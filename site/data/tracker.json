@@ -1,7 +1,7 @@
 {
   "source": "https://serenitystock.com/",
   "source_type": "third_party_archive_snapshot",
-  "last_successful_sync_utc": "2026-12-16T10:12:36+00:00",
+  "last_successful_sync_utc": "2026-12-16T20:17:42+00:00",
   "disclaimer": "Not an official or complete X feed. Changes are between observed archive snapshots, not the date a post was authored.",
   "stocks": [
     {
@@ -348,36 +348,6 @@
       }
     },
     {
-      "ticker": "JBL",
-      "stance": "neutral",
-      "summary_en": "Mentions JBL as one of SIVE's ongoing pluggable engagements.",
-      "mentions": 71,
-      "last_seen": "Nov 29, 2026, 05:15 AM",
-      "first_mention": "Dec 01, 2025, 06:25 PM",
-      "detail_url": "https://serenitystock.com/stocks/NYQ/JBL",
-      "post_url": "https://x.com/aleabitoreddit/status/2126907956880941430",
-      "company_name": "",
-      "stance_changed": false,
-      "new_mention_since_previous": false,
-      "changed_since_previous": false,
-      "new_since_previous": false,
-      "previous_stance": null,
-      "mentions_delta": 0,
-      "stance_history": [],
-      "summary_ko": "JBL을 SIVE의 현재 진행 중인 플러그형 계약 중 하나로 언급합니다.",
-      "price": {
-        "latest_close": 233.47,
-        "latest_date": "2026-12-14",
-        "first_close": 209.99,
-        "first_price_date": "2025-12-01",
-        "return_pct": 11.18,
-        "currency": "USD",
-        "basis": "unadjusted_daily_close",
-        "provider": "Yahoo Finance (unofficial via yfinance)",
-        "fetched_utc": "2026-12-16T10:12:42+00:00"
-      }
-    },
-    {
       "ticker": "IQE.L",
       "stance": "bullish",
       "summary_en": "Author says they wrote the original thesis on IQE amid the CW laser/silicon photonics shift.",
@@ -606,87 +576,6 @@
       }
     },
     {
-      "ticker": "ANT",
-      "stance": "bullish",
-      "summary_en": "Author shares Leopold's forecast that ANT could run-rate many hundreds of billions in revenue by end-2027, plausibly approaching $1T on its own.",
-      "mentions": 14,
-      "last_seen": "Nov 28, 2026, 08:55 AM",
-      "first_mention": "Oct 26, 2026, 04:14 PM",
-      "detail_url": "https://serenitystock.com/stocks/UNKNOWN/ANT",
-      "post_url": "https://x.com/aleabitoreddit/status/2126600942560919834",
-      "company_name": "",
-      "stance_changed": false,
-      "new_mention_since_previous": false,
-      "changed_since_previous": false,
-      "new_since_previous": false,
-      "previous_stance": null,
-      "mentions_delta": 0,
-      "stance_history": [
-        {
-          "observed_at_utc": "2026-11-10T23:46:34+00:00",
-          "from": "bullish",
-          "to": "bearish"
-        },
-        {
-          "observed_at_utc": "2026-11-11T23:56:52+00:00",
-          "from": "bearish",
-          "to": "bullish"
-        },
-        {
-          "observed_at_utc": "2026-11-16T23:52:45+00:00",
-          "from": "bullish",
-          "to": "bearish"
-        },
-        {
-          "observed_at_utc": "2026-11-17T11:59:37+00:00",
-          "from": "bearish",
-          "to": "unclear"
-        },
-        {
-          "observed_at_utc": "2026-11-18T23:58:49+00:00",
-          "from": "unclear",
-          "to": "neutral"
-        },
-        {
-          "observed_at_utc": "2026-11-19T23:54:50+00:00",
-          "from": "neutral",
-          "to": "unclear"
-        },
-        {
-          "observed_at_utc": "2026-11-20T23:57:18+00:00",
-          "from": "unclear",
-          "to": "bearish"
-        },
-        {
-          "observed_at_utc": "2026-11-24T23:58:21+00:00",
-          "from": "bearish",
-          "to": "neutral"
-        },
-        {
-          "observed_at_utc": "2026-11-28T04:44:25+00:00",
-          "from": "neutral",
-          "to": "unclear"
-        },
-        {
-          "observed_at_utc": "2026-11-28T14:13:27+00:00",
-          "from": "unclear",
-          "to": "bullish"
-        }
-      ],
-      "summary_ko": "저자는 2027년 말까지 ANT가 수천억 달러의 매출을 올릴 수 있다는 레오폴드의 전망에 동의하며, ANT 자체적으로 1조 달러에 근접할 가능성이 있다고 봅니다.",
-      "price": {
-        "latest_close": 123.21,
-        "latest_date": "2026-12-14",
-        "first_close": 97.17,
-        "first_price_date": "2026-11-19",
-        "return_pct": 26.8,
-        "currency": "USD",
-        "basis": "unadjusted_daily_close",
-        "provider": "Yahoo Finance (unofficial via yfinance)",
-        "fetched_utc": "2026-12-16T10:12:44+00:00"
-      }
-    },
-    {
       "ticker": "000660.KS",
       "stance": "bullish",
       "summary_en": "Author notes Leopold's estimate that SKHY trades around 2x 2027 earnings and can buy back half the company by end-2027.",
@@ -825,62 +714,6 @@
       }
     },
     {
-      "ticker": "GOOGL",
-      "stance": "neutral",
-      "summary_en": "Author cites Google Threat Intelligence Group's November finding of a significant inflection point in autonomous AI threat activity.",
-      "mentions": 232,
-      "last_seen": "Nov 27, 2026, 08:04 PM",
-      "first_mention": "Jul 03, 2025, 09:57 AM",
-      "detail_url": "https://serenitystock.com/stocks/NMS/GOOGL",
-      "post_url": "https://x.com/aleabitoreddit/status/2126406828980686901",
-      "company_name": "",
-      "stance_changed": false,
-      "new_mention_since_previous": false,
-      "changed_since_previous": false,
-      "new_since_previous": false,
-      "previous_stance": null,
-      "mentions_delta": 0,
-      "stance_history": [
-        {
-          "observed_at_utc": "2026-11-05T23:52:53+00:00",
-          "from": "neutral",
-          "to": "bullish"
-        },
-        {
-          "observed_at_utc": "2026-11-07T23:45:09+00:00",
-          "from": "bullish",
-          "to": "neutral"
-        },
-        {
-          "observed_at_utc": "2026-11-24T06:09:31+00:00",
-          "from": "neutral",
-          "to": "unclear"
-        },
-        {
-          "observed_at_utc": "2026-11-24T23:58:21+00:00",
-          "from": "unclear",
-          "to": "watchlist"
-        },
-        {
-          "observed_at_utc": "2026-11-28T04:44:25+00:00",
-          "from": "watchlist",
-          "to": "neutral"
-        }
-      ],
-      "summary_ko": "작가는 Google Threat Intelligence Group이 11월에 발표한 자율 AI 위협 활동의 중대한 전환점에 대한 조사 결과를 인용합니다.",
-      "price": {
-        "latest_close": 266.59,
-        "latest_date": "2026-12-14",
-        "first_close": 179.53,
-        "first_price_date": "2025-07-03",
-        "return_pct": 48.49,
-        "currency": "USD",
-        "basis": "unadjusted_daily_close",
-        "provider": "Yahoo Finance (unofficial via yfinance)",
-        "fetched_utc": "2026-12-16T10:12:45+00:00"
-      }
-    },
-    {
       "ticker": "CRWD",
       "stance": "neutral",
       "summary_en": "Author notes CrowdStrike confirmed AI agents were used against 200+ organizations and access at nine organizations in October.",
@@ -914,52 +747,6 @@
         "basis": "unadjusted_daily_close",
         "provider": "Yahoo Finance (unofficial via yfinance)",
         "fetched_utc": "2026-12-16T10:12:45+00:00"
-      }
-    },
-    {
-      "ticker": "AMZN",
-      "stance": "neutral",
-      "summary_en": "Author cites Amazon Threat Intelligence's November report that a Chinese-nexus actor's Cairn AI agents found a zero-day on their own, targeting universities.",
-      "mentions": 188,
-      "last_seen": "Nov 27, 2026, 08:04 PM",
-      "first_mention": "Sep 24, 2025, 11:36 PM",
-      "detail_url": "https://serenitystock.com/stocks/NMS/AMZN",
-      "post_url": "https://x.com/aleabitoreddit/status/2126406828980686901",
-      "company_name": "",
-      "stance_changed": false,
-      "new_mention_since_previous": false,
-      "changed_since_previous": false,
-      "new_since_previous": false,
-      "previous_stance": null,
-      "mentions_delta": 0,
-      "stance_history": [
-        {
-          "observed_at_utc": "2026-11-02T23:46:49+00:00",
-          "from": "bullish",
-          "to": "neutral"
-        },
-        {
-          "observed_at_utc": "2026-11-24T06:09:31+00:00",
-          "from": "neutral",
-          "to": "unclear"
-        },
-        {
-          "observed_at_utc": "2026-11-28T04:44:25+00:00",
-          "from": "unclear",
-          "to": "neutral"
-        }
-      ],
-      "summary_ko": "작성자는 Amazon Threat Intelligence의 11월 보고서를 인용하여 중국과 연관된 공격 주체의 Cairn AI 에이전트가 대학을 대상으로 한 제로데이를 자체적으로 발견했다고 언급합니다.",
-      "price": {
-        "latest_close": 253.28,
-        "latest_date": "2026-12-14",
-        "first_close": 220.21,
-        "first_price_date": "2025-09-24",
-        "return_pct": 15.02,
-        "currency": "USD",
-        "basis": "unadjusted_daily_close",
-        "provider": "Yahoo Finance (unofficial via yfinance)",
-        "fetched_utc": "2026-12-16T10:12:46+00:00"
       }
     },
     {
@@ -1145,67 +932,6 @@
         "first_close": 86.97,
         "first_price_date": "2025-10-06",
         "return_pct": 103.12,
-        "currency": "USD",
-        "basis": "unadjusted_daily_close",
-        "provider": "Yahoo Finance (unofficial via yfinance)",
-        "fetched_utc": "2026-12-16T10:12:47+00:00"
-      }
-    },
-    {
-      "ticker": "MRVL",
-      "stance": "neutral",
-      "summary_en": "Author notes Marvell acquired Lumentum at an implied $115B valuation in November as part of Lumentum's timeline.",
-      "mentions": 202,
-      "last_seen": "Nov 25, 2026, 11:49 PM",
-      "first_mention": "Aug 25, 2025, 08:41 PM",
-      "detail_url": "https://serenitystock.com/stocks/NMS/MRVL",
-      "post_url": "https://x.com/aleabitoreddit/status/2125738646477455841",
-      "company_name": "",
-      "stance_changed": false,
-      "new_mention_since_previous": false,
-      "changed_since_previous": false,
-      "new_since_previous": false,
-      "previous_stance": null,
-      "mentions_delta": 0,
-      "stance_history": [
-        {
-          "observed_at_utc": "2026-10-30T11:52:23+00:00",
-          "from": "bullish",
-          "to": "unclear"
-        },
-        {
-          "observed_at_utc": "2026-11-02T23:46:49+00:00",
-          "from": "unclear",
-          "to": "bullish"
-        },
-        {
-          "observed_at_utc": "2026-11-03T11:56:43+00:00",
-          "from": "bullish",
-          "to": "neutral"
-        },
-        {
-          "observed_at_utc": "2026-11-05T12:04:42+00:00",
-          "from": "neutral",
-          "to": "unclear"
-        },
-        {
-          "observed_at_utc": "2026-11-12T12:07:42+00:00",
-          "from": "unclear",
-          "to": "bullish"
-        },
-        {
-          "observed_at_utc": "2026-11-13T23:49:43+00:00",
-          "from": "bullish",
-          "to": "neutral"
-        }
-      ],
-      "summary_ko": "작성자 주: 마벨은 11월에 루멘텀의 일정에 따라 시가총액 1,150억 달러로 루멘텀을 인수했습니다.",
-      "price": {
-        "latest_close": 147.51,
-        "latest_date": "2026-12-14",
-        "first_close": 72.95,
-        "first_price_date": "2025-08-25",
-        "return_pct": 102.21,
         "currency": "USD",
         "basis": "unadjusted_daily_close",
         "provider": "Yahoo Finance (unofficial via yfinance)",
@@ -2942,67 +2668,123 @@
       }
     },
     {
-      "ticker": "TSM",
+      "ticker": "STM",
       "stance": "bullish",
-      "summary_en": "Author notes TSM implemented 10% mature node price hikes recently, with Powerchip following suit for 2027.",
-      "mentions": 194,
-      "last_seen": "Dec 16, 2026, 07:52 AM",
-      "first_mention": "Sep 24, 2025, 11:36 PM",
-      "detail_url": "https://serenitystock.com/stocks/NYQ/TSM",
-      "post_url": "https://x.com/aleabitoreddit/status/2133108103407362424",
-      "company_name": "",
-      "stance_changed": false,
-      "new_mention_since_previous": true,
-      "changed_since_previous": true,
-      "new_since_previous": false,
-      "previous_stance": null,
-      "mentions_delta": 2,
-      "stance_history": [
-        {
-          "observed_at_utc": "2026-11-06T23:47:05+00:00",
-          "from": "neutral",
-          "to": "bullish"
-        },
-        {
-          "observed_at_utc": "2026-11-07T23:45:09+00:00",
-          "from": "bullish",
-          "to": "neutral"
-        },
-        {
-          "observed_at_utc": "2026-11-11T23:56:52+00:00",
-          "from": "neutral",
-          "to": "bullish"
-        }
-      ],
-      "price": {
-        "latest_close": 323.2,
-        "latest_date": "2026-12-14",
-        "first_close": 280.71,
-        "first_price_date": "2025-09-24",
-        "return_pct": 15.14,
-        "currency": "USD",
-        "basis": "unadjusted_daily_close",
-        "provider": "Yahoo Finance (unofficial via yfinance)",
-        "fetched_utc": "2026-12-16T10:13:02+00:00"
-      },
-      "summary_ko": "작성자는 TSM이 최근 10%의 성숙 노드 가격 인상을 단행했으며, 파워칩도 2027년에 이를 따를 것이라고 언급합니다."
-    },
-    {
-      "ticker": "LITE",
-      "stance": "unclear",
-      "summary_en": "Author mentions LITE as customer of speculated sole-source supplier RF Materials in optical pump laser bottleneck context.",
-      "mentions": 456,
-      "last_seen": "Dec 16, 2026, 07:52 AM",
-      "first_mention": "Oct 25, 2025, 06:17 AM",
-      "detail_url": "https://serenitystock.com/stocks/NMS/LITE",
-      "post_url": "https://x.com/aleabitoreddit/status/2133108103407362424",
+      "summary_en": "Bullish on STM's acquisition of Almae and subsequent multi-billion dollar AWS CW laser contract, with a speculative model of ~$350m-$700m annual revenue at 45%-50% gross margins.",
+      "mentions": 6,
+      "last_seen": "Dec 16, 2026, 11:39 AM",
+      "first_mention": "Feb 07, 2026, 01:44 PM",
+      "detail_url": "https://serenitystock.com/stocks/NYQ/STM",
+      "post_url": "https://x.com/aleabitoreddit/status/2133165183002648984",
       "company_name": "",
       "stance_changed": true,
       "new_mention_since_previous": true,
       "changed_since_previous": true,
       "new_since_previous": false,
       "previous_stance": "neutral",
-      "mentions_delta": 11,
+      "mentions_delta": 2,
+      "stance_history": [
+        {
+          "observed_at_utc": "2026-12-16T20:17:42+00:00",
+          "from": "neutral",
+          "to": "bullish"
+        }
+      ],
+      "price": {
+        "latest_close": 39.57,
+        "latest_date": "2026-12-14",
+        "first_close": 32.51,
+        "first_price_date": "2026-02-09",
+        "return_pct": 21.72,
+        "currency": "USD",
+        "basis": "unadjusted_daily_close",
+        "provider": "Yahoo Finance (unofficial via yfinance)",
+        "fetched_utc": "2026-12-16T10:13:42+00:00"
+      },
+      "summary_ko": "STM의 Almae 인수 및 후속 AWS CW 레이저 계약(수십억 달러 규모)에 대해 낙관적이며, 45%~50%의 매출총이익률로 연간 매출액이 약 3억 5천만~7억 달러에 달할 것으로 추정되는 모델을 제시합니다."
+    },
+    {
+      "ticker": "MRVL",
+      "stance": "unclear",
+      "summary_en": "Mentions MRVL only in passing as part of a vertical integration trend alongside LITE; no specific investment stance is given.",
+      "mentions": 205,
+      "last_seen": "Dec 16, 2026, 11:39 AM",
+      "first_mention": "Aug 25, 2025, 08:41 PM",
+      "detail_url": "https://serenitystock.com/stocks/NMS/MRVL",
+      "post_url": "https://x.com/aleabitoreddit/status/2133165183002648984",
+      "company_name": "",
+      "stance_changed": true,
+      "new_mention_since_previous": true,
+      "changed_since_previous": true,
+      "new_since_previous": false,
+      "previous_stance": "neutral",
+      "mentions_delta": 3,
+      "stance_history": [
+        {
+          "observed_at_utc": "2026-10-30T11:52:23+00:00",
+          "from": "bullish",
+          "to": "unclear"
+        },
+        {
+          "observed_at_utc": "2026-11-02T23:46:49+00:00",
+          "from": "unclear",
+          "to": "bullish"
+        },
+        {
+          "observed_at_utc": "2026-11-03T11:56:43+00:00",
+          "from": "bullish",
+          "to": "neutral"
+        },
+        {
+          "observed_at_utc": "2026-11-05T12:04:42+00:00",
+          "from": "neutral",
+          "to": "unclear"
+        },
+        {
+          "observed_at_utc": "2026-11-12T12:07:42+00:00",
+          "from": "unclear",
+          "to": "bullish"
+        },
+        {
+          "observed_at_utc": "2026-11-13T23:49:43+00:00",
+          "from": "bullish",
+          "to": "neutral"
+        },
+        {
+          "observed_at_utc": "2026-12-16T20:17:42+00:00",
+          "from": "neutral",
+          "to": "unclear"
+        }
+      ],
+      "price": {
+        "latest_close": 147.51,
+        "latest_date": "2026-12-14",
+        "first_close": 72.95,
+        "first_price_date": "2025-08-25",
+        "return_pct": 102.21,
+        "currency": "USD",
+        "basis": "unadjusted_daily_close",
+        "provider": "Yahoo Finance (unofficial via yfinance)",
+        "fetched_utc": "2026-12-16T10:12:47+00:00"
+      },
+      "summary_ko": "LITE와 함께 수직 통합 추세의 일환으로 MRVL을 언급할 뿐 구체적인 투자 입장은 제시하지 않습니다."
+    },
+    {
+      "ticker": "LITE",
+      "stance": "neutral",
+      "summary_en": "Mentions LITE as part of a vertical integration trend and notes LITE/COHR focus on 400mW+ higher ranges, suggesting limited direct competition with STM at lower ranges.",
+      "mentions": 457,
+      "last_seen": "Dec 16, 2026, 11:39 AM",
+      "first_mention": "Oct 25, 2025, 06:17 AM",
+      "detail_url": "https://serenitystock.com/stocks/NMS/LITE",
+      "post_url": "https://x.com/aleabitoreddit/status/2133165183002648984",
+      "company_name": "",
+      "stance_changed": true,
+      "new_mention_since_previous": true,
+      "changed_since_previous": true,
+      "new_since_previous": false,
+      "previous_stance": "unclear",
+      "mentions_delta": 1,
       "stance_history": [
         {
           "observed_at_utc": "2026-10-29T05:54:36+00:00",
@@ -3078,6 +2860,11 @@
           "observed_at_utc": "2026-12-16T10:12:36+00:00",
           "from": "neutral",
           "to": "unclear"
+        },
+        {
+          "observed_at_utc": "2026-12-16T20:17:42+00:00",
+          "from": "unclear",
+          "to": "neutral"
         }
       ],
       "price": {
@@ -3091,7 +2878,170 @@
         "provider": "Yahoo Finance (unofficial via yfinance)",
         "fetched_utc": "2026-12-16T10:13:03+00:00"
       },
-      "summary_ko": "작성자는 광 펌프 레이저 병목 현상과 관련하여 LITE를 RF Materials의 단독 공급업체 고객으로 언급합니다."
+      "summary_ko": "LITE가 수직 통합 추세의 일환임을 언급하고, LITE/COHR이 400mW 이상의 고출력 범위에 초점을 맞추고 있음을 언급하며, 저출력 범위에서는 STM과의 직접적인 경쟁이 제한적일 것으로 시사합니다."
+    },
+    {
+      "ticker": "COHR",
+      "stance": "neutral",
+      "summary_en": "Mentions COHR as focusing on 400mW+ higher ranges, citing Coherent's $20B LTA grounded in 400mW; no explicit investment stance.",
+      "mentions": 237,
+      "last_seen": "Dec 16, 2026, 11:39 AM",
+      "first_mention": "Dec 01, 2025, 05:21 PM",
+      "detail_url": "https://serenitystock.com/stocks/NYQ/COHR",
+      "post_url": "https://x.com/aleabitoreddit/status/2133165183002648984",
+      "company_name": "코히런트 (Coherent)",
+      "stance_changed": true,
+      "new_mention_since_previous": true,
+      "changed_since_previous": true,
+      "new_since_previous": false,
+      "previous_stance": "bullish",
+      "mentions_delta": 1,
+      "stance_history": [
+        {
+          "observed_at_utc": "2026-11-03T06:02:39+00:00",
+          "from": "bullish",
+          "to": "unclear"
+        },
+        {
+          "observed_at_utc": "2026-11-03T23:48:06+00:00",
+          "from": "unclear",
+          "to": "neutral"
+        },
+        {
+          "observed_at_utc": "2026-11-05T12:04:42+00:00",
+          "from": "neutral",
+          "to": "bullish"
+        },
+        {
+          "observed_at_utc": "2026-11-06T11:59:23+00:00",
+          "from": "bullish",
+          "to": "neutral"
+        },
+        {
+          "observed_at_utc": "2026-11-08T11:50:16+00:00",
+          "from": "neutral",
+          "to": "bullish"
+        },
+        {
+          "observed_at_utc": "2026-11-29T14:15:39+00:00",
+          "from": "bullish",
+          "to": "neutral"
+        },
+        {
+          "observed_at_utc": "2026-12-16T10:12:36+00:00",
+          "from": "neutral",
+          "to": "bullish"
+        },
+        {
+          "observed_at_utc": "2026-12-16T20:17:42+00:00",
+          "from": "bullish",
+          "to": "neutral"
+        }
+      ],
+      "price": {
+        "latest_close": 252.12,
+        "latest_date": "2026-12-14",
+        "first_close": 163.5,
+        "first_price_date": "2025-12-01",
+        "return_pct": 54.2,
+        "currency": "USD",
+        "basis": "unadjusted_daily_close",
+        "provider": "Yahoo Finance (unofficial via yfinance)",
+        "fetched_utc": "2026-12-16T10:13:04+00:00"
+      },
+      "summary_ko": "400mW 이상의 고출력 범위에 초점을 맞추고 있는 COHR을 언급하며, 400mW를 기반으로 한 Coherent의 200억 달러 규모 LTA를 인용했습니다. 명시적인 투자 입장은 없습니다."
+    },
+    {
+      "ticker": "AMZN",
+      "stance": "neutral",
+      "summary_en": "Author notes Amazon (AWS) signed a multi-billion dollar laser agreement with STM, framed as evidence that hyperscaler laser procurement is accelerating.",
+      "mentions": 192,
+      "last_seen": "Dec 16, 2026, 08:22 AM",
+      "first_mention": "Sep 24, 2025, 11:36 PM",
+      "detail_url": "https://serenitystock.com/stocks/NMS/AMZN",
+      "post_url": "https://x.com/aleabitoreddit/status/2133115598767014310",
+      "company_name": "",
+      "stance_changed": false,
+      "new_mention_since_previous": true,
+      "changed_since_previous": true,
+      "new_since_previous": false,
+      "previous_stance": null,
+      "mentions_delta": 4,
+      "stance_history": [
+        {
+          "observed_at_utc": "2026-11-02T23:46:49+00:00",
+          "from": "bullish",
+          "to": "neutral"
+        },
+        {
+          "observed_at_utc": "2026-11-24T06:09:31+00:00",
+          "from": "neutral",
+          "to": "unclear"
+        },
+        {
+          "observed_at_utc": "2026-11-28T04:44:25+00:00",
+          "from": "unclear",
+          "to": "neutral"
+        }
+      ],
+      "price": {
+        "latest_close": 253.28,
+        "latest_date": "2026-12-14",
+        "first_close": 220.21,
+        "first_price_date": "2025-09-24",
+        "return_pct": 15.02,
+        "currency": "USD",
+        "basis": "unadjusted_daily_close",
+        "provider": "Yahoo Finance (unofficial via yfinance)",
+        "fetched_utc": "2026-12-16T10:12:46+00:00"
+      },
+      "summary_ko": "작성자 주 Amazon(AWS)이 STM과 수십억 달러 규모의 레이저 계약을 체결했습니다. 이는 하이퍼스케일러의 레이저 조달이 가속화되고 있다는 증거로 해석됩니다."
+    },
+    {
+      "ticker": "TSM",
+      "stance": "bullish",
+      "summary_en": "Author notes TSM implemented 10% mature node price hikes recently, with Powerchip following suit for 2027.",
+      "mentions": 194,
+      "last_seen": "Dec 16, 2026, 07:52 AM",
+      "first_mention": "Sep 24, 2025, 11:36 PM",
+      "detail_url": "https://serenitystock.com/stocks/NYQ/TSM",
+      "post_url": "https://x.com/aleabitoreddit/status/2133108103407362424",
+      "company_name": "",
+      "stance_changed": false,
+      "new_mention_since_previous": false,
+      "changed_since_previous": false,
+      "new_since_previous": false,
+      "previous_stance": null,
+      "mentions_delta": 0,
+      "stance_history": [
+        {
+          "observed_at_utc": "2026-11-06T23:47:05+00:00",
+          "from": "neutral",
+          "to": "bullish"
+        },
+        {
+          "observed_at_utc": "2026-11-07T23:45:09+00:00",
+          "from": "bullish",
+          "to": "neutral"
+        },
+        {
+          "observed_at_utc": "2026-11-11T23:56:52+00:00",
+          "from": "neutral",
+          "to": "bullish"
+        }
+      ],
+      "summary_ko": "작성자는 TSM이 최근 10%의 성숙 노드 가격 인상을 단행했으며, 파워칩도 2027년에 이를 따를 것이라고 언급합니다.",
+      "price": {
+        "latest_close": 323.2,
+        "latest_date": "2026-12-14",
+        "first_close": 280.71,
+        "first_price_date": "2025-09-24",
+        "return_pct": 15.14,
+        "currency": "USD",
+        "basis": "unadjusted_daily_close",
+        "provider": "Yahoo Finance (unofficial via yfinance)",
+        "fetched_utc": "2026-12-16T10:13:02+00:00"
+      }
     },
     {
       "ticker": "CIEN",
@@ -3103,12 +3053,12 @@
       "detail_url": "https://serenitystock.com/stocks/NYQ/CIEN",
       "post_url": "https://x.com/aleabitoreddit/status/2133108103407362424",
       "company_name": "",
-      "stance_changed": true,
-      "new_mention_since_previous": true,
-      "changed_since_previous": true,
+      "stance_changed": false,
+      "new_mention_since_previous": false,
+      "changed_since_previous": false,
       "new_since_previous": false,
-      "previous_stance": "neutral",
-      "mentions_delta": 1,
+      "previous_stance": null,
+      "mentions_delta": 0,
       "stance_history": [
         {
           "observed_at_utc": "2026-12-16T10:12:36+00:00",
@@ -3116,6 +3066,7 @@
           "to": "bullish"
         }
       ],
+      "summary_ko": "작성자 주 CIEN은 광 펌프 레이저 병목 현상이 증가하는 가운데 가격 인상과 제약이 확인되었다고 밝혔다.",
       "price": {
         "latest_close": 249.96,
         "latest_date": "2026-12-14",
@@ -3126,8 +3077,7 @@
         "basis": "unadjusted_daily_close",
         "provider": "Yahoo Finance (unofficial via yfinance)",
         "fetched_utc": "2026-12-16T10:13:03+00:00"
-      },
-      "summary_ko": "작성자 주 CIEN은 광 펌프 레이저 병목 현상이 증가하는 가운데 가격 인상과 제약이 확인되었다고 밝혔다."
+      }
     },
     {
       "ticker": "NVDA",
@@ -3139,12 +3089,12 @@
       "detail_url": "https://serenitystock.com/stocks/NMS/NVDA",
       "post_url": "https://x.com/aleabitoreddit/status/2133094156968874102",
       "company_name": "엔비디아 (NVIDIA)",
-      "stance_changed": true,
-      "new_mention_since_previous": true,
-      "changed_since_previous": true,
+      "stance_changed": false,
+      "new_mention_since_previous": false,
+      "changed_since_previous": false,
       "new_since_previous": false,
-      "previous_stance": "unclear",
-      "mentions_delta": 2,
+      "previous_stance": null,
+      "mentions_delta": 0,
       "stance_history": [
         {
           "observed_at_utc": "2026-11-02T23:46:49+00:00",
@@ -3292,6 +3242,7 @@
           "to": "neutral"
         }
       ],
+      "summary_ko": "NVDA는 Coherent와 Lumentum에 사모 투자 자금을 제공하는 것으로 언급됩니다.",
       "price": {
         "latest_close": 123.62,
         "latest_date": "2026-12-14",
@@ -3302,8 +3253,7 @@
         "basis": "unadjusted_daily_close",
         "provider": "Yahoo Finance (unofficial via yfinance)",
         "fetched_utc": "2026-12-16T10:13:03+00:00"
-      },
-      "summary_ko": "NVDA는 Coherent와 Lumentum에 사모 투자 자금을 제공하는 것으로 언급됩니다."
+      }
     },
     {
       "ticker": "NBIS",
@@ -3316,11 +3266,11 @@
       "post_url": "https://x.com/aleabitoreddit/status/2133094156968874102",
       "company_name": "",
       "stance_changed": false,
-      "new_mention_since_previous": true,
-      "changed_since_previous": true,
+      "new_mention_since_previous": false,
+      "changed_since_previous": false,
       "new_since_previous": false,
       "previous_stance": null,
-      "mentions_delta": 5,
+      "mentions_delta": 0,
       "stance_history": [
         {
           "observed_at_utc": "2026-11-03T06:02:39+00:00",
@@ -3363,6 +3313,7 @@
           "to": "bullish"
         }
       ],
+      "summary_ko": "작성자는 3분기부터 100% 이상의 자본적 지출 선지급으로 전환한 NBIS를 올바른 자금 조달 접근 방식이라고 평가하며 칭찬했다.",
       "price": {
         "latest_close": 84.4,
         "latest_date": "2026-12-14",
@@ -3373,74 +3324,7 @@
         "basis": "unadjusted_daily_close",
         "provider": "Yahoo Finance (unofficial via yfinance)",
         "fetched_utc": "2026-12-16T10:13:04+00:00"
-      },
-      "summary_ko": "작성자는 3분기부터 100% 이상의 자본적 지출 선지급으로 전환한 NBIS를 올바른 자금 조달 접근 방식이라고 평가하며 칭찬했다."
-    },
-    {
-      "ticker": "COHR",
-      "stance": "bullish",
-      "summary_en": "Author cites Coherent as a positive example of financing growth via customer prepayments and NVDA private placements.",
-      "mentions": 236,
-      "last_seen": "Dec 16, 2026, 06:57 AM",
-      "first_mention": "Dec 01, 2025, 05:21 PM",
-      "detail_url": "https://serenitystock.com/stocks/NYQ/COHR",
-      "post_url": "https://x.com/aleabitoreddit/status/2133094156968874102",
-      "company_name": "코히런트 (Coherent)",
-      "stance_changed": true,
-      "new_mention_since_previous": true,
-      "changed_since_previous": true,
-      "new_since_previous": false,
-      "previous_stance": "neutral",
-      "mentions_delta": 8,
-      "stance_history": [
-        {
-          "observed_at_utc": "2026-11-03T06:02:39+00:00",
-          "from": "bullish",
-          "to": "unclear"
-        },
-        {
-          "observed_at_utc": "2026-11-03T23:48:06+00:00",
-          "from": "unclear",
-          "to": "neutral"
-        },
-        {
-          "observed_at_utc": "2026-11-05T12:04:42+00:00",
-          "from": "neutral",
-          "to": "bullish"
-        },
-        {
-          "observed_at_utc": "2026-11-06T11:59:23+00:00",
-          "from": "bullish",
-          "to": "neutral"
-        },
-        {
-          "observed_at_utc": "2026-11-08T11:50:16+00:00",
-          "from": "neutral",
-          "to": "bullish"
-        },
-        {
-          "observed_at_utc": "2026-11-29T14:15:39+00:00",
-          "from": "bullish",
-          "to": "neutral"
-        },
-        {
-          "observed_at_utc": "2026-12-16T10:12:36+00:00",
-          "from": "neutral",
-          "to": "bullish"
-        }
-      ],
-      "price": {
-        "latest_close": 252.12,
-        "latest_date": "2026-12-14",
-        "first_close": 163.5,
-        "first_price_date": "2025-12-01",
-        "return_pct": 54.2,
-        "currency": "USD",
-        "basis": "unadjusted_daily_close",
-        "provider": "Yahoo Finance (unofficial via yfinance)",
-        "fetched_utc": "2026-12-16T10:13:04+00:00"
-      },
-      "summary_ko": "저자는 고객 선지급금과 NVDA 사모 투자를 통한 성장 자금 조달의 긍정적인 사례로 Coherent를 인용합니다."
+      }
     },
     {
       "ticker": "AAOI",
@@ -3452,12 +3336,12 @@
       "detail_url": "https://serenitystock.com/stocks/NGM/AAOI",
       "post_url": "https://x.com/aleabitoreddit/status/2133094156968874102",
       "company_name": "어플라이드 옵토일렉트로닉스 (Applied Optoelectronics)",
-      "stance_changed": true,
-      "new_mention_since_previous": true,
-      "changed_since_previous": true,
+      "stance_changed": false,
+      "new_mention_since_previous": false,
+      "changed_since_previous": false,
       "new_since_previous": false,
-      "previous_stance": "bullish",
-      "mentions_delta": 4,
+      "previous_stance": null,
+      "mentions_delta": 0,
       "stance_history": [
         {
           "observed_at_utc": "2026-11-02T23:46:49+00:00",
@@ -3505,6 +3389,7 @@
           "to": "bearish"
         }
       ],
+      "summary_ko": "작가는 강력한 기반 광학 수요에도 불구하고 고객 선불금이 아닌 공모 시장 희석 및 ATM 오퍼링을 통해 성장을 도모하는 AAOI를 비판합니다.",
       "price": {
         "latest_close": 32.97,
         "latest_date": "2026-12-14",
@@ -3515,8 +3400,7 @@
         "basis": "unadjusted_daily_close",
         "provider": "Yahoo Finance (unofficial via yfinance)",
         "fetched_utc": "2026-12-16T10:13:04+00:00"
-      },
-      "summary_ko": "작가는 강력한 기반 광학 수요에도 불구하고 고객 선불금이 아닌 공모 시장 희석 및 ATM 오퍼링을 통해 성장을 도모하는 AAOI를 비판합니다."
+      }
     },
     {
       "ticker": "UBER",
@@ -3528,12 +3412,12 @@
       "detail_url": "https://serenitystock.com/stocks/NYQ/UBER",
       "post_url": "https://x.com/aleabitoreddit/status/2133074211463913858",
       "company_name": "",
-      "stance_changed": true,
-      "new_mention_since_previous": true,
-      "changed_since_previous": true,
+      "stance_changed": false,
+      "new_mention_since_previous": false,
+      "changed_since_previous": false,
       "new_since_previous": false,
-      "previous_stance": "unclear",
-      "mentions_delta": 1,
+      "previous_stance": null,
+      "mentions_delta": 0,
       "stance_history": [
         {
           "observed_at_utc": "2026-11-12T23:53:52+00:00",
@@ -3546,6 +3430,7 @@
           "to": "bearish"
         }
       ],
+      "summary_ko": "작성자 주 Uber는 수개월 동안 매도세를 보였습니다.",
       "price": {
         "latest_close": 60.23,
         "latest_date": "2026-12-14",
@@ -3556,8 +3441,7 @@
         "basis": "unadjusted_daily_close",
         "provider": "Yahoo Finance (unofficial via yfinance)",
         "fetched_utc": "2026-12-16T10:13:04+00:00"
-      },
-      "summary_ko": "작성자 주 Uber는 수개월 동안 매도세를 보였습니다."
+      }
     },
     {
       "ticker": "PL",
@@ -3569,12 +3453,12 @@
       "detail_url": "https://serenitystock.com/stocks/NYQ/PL",
       "post_url": "https://x.com/aleabitoreddit/status/2133074211463913858",
       "company_name": "",
-      "stance_changed": true,
-      "new_mention_since_previous": true,
-      "changed_since_previous": true,
+      "stance_changed": false,
+      "new_mention_since_previous": false,
+      "changed_since_previous": false,
       "new_since_previous": false,
-      "previous_stance": "neutral",
-      "mentions_delta": 1,
+      "previous_stance": null,
+      "mentions_delta": 0,
       "stance_history": [
         {
           "observed_at_utc": "2026-12-16T10:12:36+00:00",
@@ -3582,6 +3466,7 @@
           "to": "bearish"
         }
       ],
+      "summary_ko": "저자는 Planet Labs가 쇠락의 길을 걷고 있는 것으로 보이는 인기 있는 우주 기업 중 하나라고 말합니다.",
       "price": {
         "latest_close": 11.78,
         "latest_date": "2026-12-14",
@@ -3592,8 +3477,7 @@
         "basis": "unadjusted_daily_close",
         "provider": "Yahoo Finance (unofficial via yfinance)",
         "fetched_utc": "2026-12-16T10:13:05+00:00"
-      },
-      "summary_ko": "저자는 Planet Labs가 쇠락의 길을 걷고 있는 것으로 보이는 인기 있는 우주 기업 중 하나라고 말합니다."
+      }
     },
     {
       "ticker": "NFLX",
@@ -3605,12 +3489,12 @@
       "detail_url": "https://serenitystock.com/stocks/NMS/NFLX",
       "post_url": "https://x.com/aleabitoreddit/status/2133074211463913858",
       "company_name": "",
-      "stance_changed": true,
-      "new_mention_since_previous": true,
-      "changed_since_previous": true,
+      "stance_changed": false,
+      "new_mention_since_previous": false,
+      "changed_since_previous": false,
       "new_since_previous": false,
-      "previous_stance": "bullish",
-      "mentions_delta": 1,
+      "previous_stance": null,
+      "mentions_delta": 0,
       "stance_history": [
         {
           "observed_at_utc": "2026-12-16T10:12:36+00:00",
@@ -3618,6 +3502,7 @@
           "to": "bearish"
         }
       ],
+      "summary_ko": "작성자는 넷플릭스가 수개월 동안 매도세를 보였다고 언급합니다.",
       "price": {
         "latest_close": 59.41,
         "latest_date": "2026-12-14",
@@ -3628,8 +3513,7 @@
         "basis": "unadjusted_daily_close",
         "provider": "Yahoo Finance (unofficial via yfinance)",
         "fetched_utc": "2026-12-16T10:13:05+00:00"
-      },
-      "summary_ko": "작성자는 넷플릭스가 수개월 동안 매도세를 보였다고 언급합니다."
+      }
     },
     {
       "ticker": "LAES",
@@ -3641,12 +3525,12 @@
       "detail_url": "https://serenitystock.com/stocks/NMS/LAES",
       "post_url": "https://x.com/aleabitoreddit/status/2133074211463913858",
       "company_name": "",
-      "stance_changed": true,
-      "new_mention_since_previous": true,
-      "changed_since_previous": true,
+      "stance_changed": false,
+      "new_mention_since_previous": false,
+      "changed_since_previous": false,
       "new_since_previous": false,
-      "previous_stance": "neutral",
-      "mentions_delta": 1,
+      "previous_stance": null,
+      "mentions_delta": 0,
       "stance_history": [
         {
           "observed_at_utc": "2026-12-16T10:12:36+00:00",
@@ -3654,6 +3538,7 @@
           "to": "bullish"
         }
       ],
+      "summary_ko": "저자는 LAES를 성과가 뛰어난 사이버 보안/PQC 명칭의 일부로 인용합니다.",
       "price": {
         "latest_close": 3.97,
         "latest_date": "2026-12-14",
@@ -3664,8 +3549,7 @@
         "basis": "unadjusted_daily_close",
         "provider": "Yahoo Finance (unofficial via yfinance)",
         "fetched_utc": "2026-12-16T10:13:05+00:00"
-      },
-      "summary_ko": "저자는 LAES를 성과가 뛰어난 사이버 보안/PQC 명칭의 일부로 인용합니다."
+      }
     },
     {
       "ticker": "KODK",
@@ -3680,22 +3564,22 @@
       "stance_changed": false,
       "new_mention_since_previous": false,
       "changed_since_previous": false,
-      "new_since_previous": true,
+      "new_since_previous": false,
       "previous_stance": null,
-      "mentions_delta": null,
+      "mentions_delta": 0,
       "stance_history": [],
+      "summary_ko": "저자는 코닥에 마이크로필름/사이버 보안이라는 딱지를 붙이면 PQC 서사에 추가된다고 비꼬듯이 말합니다.",
       "price": {
-        "latest_close": 9.17,
-        "latest_date": "2026-12-14",
-        "first_close": null,
-        "first_price_date": null,
-        "return_pct": null,
+        "latest_close": 8.73,
+        "latest_date": "2026-12-16",
+        "first_close": 8.73,
+        "first_price_date": "2026-12-16",
+        "return_pct": 0.0,
         "currency": "USD",
         "basis": "unadjusted_daily_close",
         "provider": "Yahoo Finance (unofficial via yfinance)",
-        "fetched_utc": "2026-12-16T10:13:05+00:00"
-      },
-      "summary_ko": "저자는 코닥에 마이크로필름/사이버 보안이라는 딱지를 붙이면 PQC 서사에 추가된다고 비꼬듯이 말합니다."
+        "fetched_utc": "2026-12-16T20:17:48+00:00"
+      }
     },
     {
       "ticker": "IAM",
@@ -3710,22 +3594,22 @@
       "stance_changed": false,
       "new_mention_since_previous": false,
       "changed_since_previous": false,
-      "new_since_previous": true,
+      "new_since_previous": false,
       "previous_stance": null,
-      "mentions_delta": null,
+      "mentions_delta": 0,
       "stance_history": [],
+      "summary_ko": "저자는 IAM을 성과가 뛰어난 바이오테크 기업의 예로 들고 있습니다.",
       "price": {
-        "latest_close": 21.09,
-        "latest_date": "2026-12-14",
-        "first_close": null,
-        "first_price_date": null,
-        "return_pct": null,
+        "latest_close": 19.11,
+        "latest_date": "2026-12-16",
+        "first_close": 19.11,
+        "first_price_date": "2026-12-16",
+        "return_pct": 0.0,
         "currency": "USD",
         "basis": "unadjusted_daily_close",
         "provider": "Yahoo Finance (unofficial via yfinance)",
-        "fetched_utc": "2026-12-16T10:13:06+00:00"
-      },
-      "summary_ko": "저자는 IAM을 성과가 뛰어난 바이오테크 기업의 예로 들고 있습니다."
+        "fetched_utc": "2026-12-16T20:17:48+00:00"
+      }
     },
     {
       "ticker": "EMEMORY",
@@ -3740,9 +3624,9 @@
       "stance_changed": false,
       "new_mention_since_previous": false,
       "changed_since_previous": false,
-      "new_since_previous": true,
+      "new_since_previous": false,
       "previous_stance": null,
-      "mentions_delta": null,
+      "mentions_delta": 0,
       "stance_history": [],
       "summary_ko": "작가는 EMemory를 뛰어난 성과를 거둔 사이버 보안/PQC 기업으로 언급합니다."
     },
@@ -3756,12 +3640,12 @@
       "detail_url": "https://serenitystock.com/stocks/NMS/ASTS",
       "post_url": "https://x.com/aleabitoreddit/status/2133074211463913858",
       "company_name": "AST 스페이스모바일",
-      "stance_changed": true,
-      "new_mention_since_previous": true,
-      "changed_since_previous": true,
+      "stance_changed": false,
+      "new_mention_since_previous": false,
+      "changed_since_previous": false,
       "new_since_previous": false,
-      "previous_stance": "neutral",
-      "mentions_delta": 1,
+      "previous_stance": null,
+      "mentions_delta": 0,
       "stance_history": [
         {
           "observed_at_utc": "2026-11-06T23:47:05+00:00",
@@ -3779,6 +3663,7 @@
           "to": "bearish"
         }
       ],
+      "summary_ko": "작가는 AST와 같은 인기 있는 우주 관련 이름이 인기를 잃고 있는 것 같다고 말합니다.",
       "price": {
         "latest_close": 23.43,
         "latest_date": "2026-12-14",
@@ -3789,8 +3674,246 @@
         "basis": "unadjusted_daily_close",
         "provider": "Yahoo Finance (unofficial via yfinance)",
         "fetched_utc": "2026-12-16T10:13:06+00:00"
+      }
+    },
+    {
+      "ticker": "GOOGL",
+      "stance": "bullish",
+      "summary_en": "Author is positive on Google after its Gemini Titanium cyberdefense launch and says Google has been outperforming ANT and OpenAI lately.",
+      "mentions": 236,
+      "last_seen": "Dec 16, 2026, 04:48 PM",
+      "first_mention": "Jul 03, 2025, 09:57 AM",
+      "detail_url": "https://serenitystock.com/stocks/NMS/GOOGL",
+      "post_url": "https://x.com/aleabitoreddit/status/2133242861177200915",
+      "company_name": "",
+      "stance_changed": true,
+      "new_mention_since_previous": true,
+      "changed_since_previous": true,
+      "new_since_previous": false,
+      "previous_stance": "neutral",
+      "mentions_delta": 4,
+      "stance_history": [
+        {
+          "observed_at_utc": "2026-11-05T23:52:53+00:00",
+          "from": "neutral",
+          "to": "bullish"
+        },
+        {
+          "observed_at_utc": "2026-11-07T23:45:09+00:00",
+          "from": "bullish",
+          "to": "neutral"
+        },
+        {
+          "observed_at_utc": "2026-11-24T06:09:31+00:00",
+          "from": "neutral",
+          "to": "unclear"
+        },
+        {
+          "observed_at_utc": "2026-11-24T23:58:21+00:00",
+          "from": "unclear",
+          "to": "watchlist"
+        },
+        {
+          "observed_at_utc": "2026-11-28T04:44:25+00:00",
+          "from": "watchlist",
+          "to": "neutral"
+        },
+        {
+          "observed_at_utc": "2026-12-16T20:17:42+00:00",
+          "from": "neutral",
+          "to": "bullish"
+        }
+      ],
+      "price": {
+        "latest_close": 266.59,
+        "latest_date": "2026-12-14",
+        "first_close": 179.53,
+        "first_price_date": "2025-07-03",
+        "return_pct": 48.49,
+        "currency": "USD",
+        "basis": "unadjusted_daily_close",
+        "provider": "Yahoo Finance (unofficial via yfinance)",
+        "fetched_utc": "2026-12-16T10:12:45+00:00"
       },
-      "summary_ko": "작가는 AST와 같은 인기 있는 우주 관련 이름이 인기를 잃고 있는 것 같다고 말합니다."
+      "summary_ko": "작성자는 Gemini Titanium 사이버 방어 솔루션 출시 이후 Google에 대해 긍정적인 입장을 보이며, 최근 Google이 ANT와 OpenAI를 능가하고 있다고 말합니다."
+    },
+    {
+      "ticker": "ANT",
+      "stance": "unclear",
+      "summary_en": "Author mentions ANT only as a competitor that Google has been outperforming lately, with no standalone analysis.",
+      "mentions": 22,
+      "last_seen": "Dec 16, 2026, 04:48 PM",
+      "first_mention": "Oct 26, 2026, 04:14 PM",
+      "detail_url": "https://serenitystock.com/stocks/UNKNOWN/ANT",
+      "post_url": "https://x.com/aleabitoreddit/status/2133242861177200915",
+      "company_name": "",
+      "stance_changed": true,
+      "new_mention_since_previous": true,
+      "changed_since_previous": true,
+      "new_since_previous": false,
+      "previous_stance": "bullish",
+      "mentions_delta": 8,
+      "stance_history": [
+        {
+          "observed_at_utc": "2026-11-10T23:46:34+00:00",
+          "from": "bullish",
+          "to": "bearish"
+        },
+        {
+          "observed_at_utc": "2026-11-11T23:56:52+00:00",
+          "from": "bearish",
+          "to": "bullish"
+        },
+        {
+          "observed_at_utc": "2026-11-16T23:52:45+00:00",
+          "from": "bullish",
+          "to": "bearish"
+        },
+        {
+          "observed_at_utc": "2026-11-17T11:59:37+00:00",
+          "from": "bearish",
+          "to": "unclear"
+        },
+        {
+          "observed_at_utc": "2026-11-18T23:58:49+00:00",
+          "from": "unclear",
+          "to": "neutral"
+        },
+        {
+          "observed_at_utc": "2026-11-19T23:54:50+00:00",
+          "from": "neutral",
+          "to": "unclear"
+        },
+        {
+          "observed_at_utc": "2026-11-20T23:57:18+00:00",
+          "from": "unclear",
+          "to": "bearish"
+        },
+        {
+          "observed_at_utc": "2026-11-24T23:58:21+00:00",
+          "from": "bearish",
+          "to": "neutral"
+        },
+        {
+          "observed_at_utc": "2026-11-28T04:44:25+00:00",
+          "from": "neutral",
+          "to": "unclear"
+        },
+        {
+          "observed_at_utc": "2026-11-28T14:13:27+00:00",
+          "from": "unclear",
+          "to": "bullish"
+        },
+        {
+          "observed_at_utc": "2026-12-16T20:17:42+00:00",
+          "from": "bullish",
+          "to": "unclear"
+        }
+      ],
+      "price": {
+        "latest_close": 123.21,
+        "latest_date": "2026-12-14",
+        "first_close": 97.17,
+        "first_price_date": "2026-11-19",
+        "return_pct": 26.8,
+        "currency": "USD",
+        "basis": "unadjusted_daily_close",
+        "provider": "Yahoo Finance (unofficial via yfinance)",
+        "fetched_utc": "2026-12-16T10:12:44+00:00"
+      },
+      "summary_ko": "작가는 ANT를 Google이 최근에 능가하고 있는 경쟁사로만 언급하고 있으며, ANT에 대한 별도의 분석은 없습니다."
+    },
+    {
+      "ticker": "SIVE.ST",
+      "stance": "bullish",
+      "summary_en": "Author suggests SIVE's capacity expansion to 300m CW DFB lasers makes more sense given TrendForce's overwhelming demand projections for AI-era EML and CW-DFB chips.",
+      "mentions": 493,
+      "last_seen": "Dec 16, 2026, 03:27 PM",
+      "first_mention": "Dec 23, 2025, 11:13 PM",
+      "detail_url": "https://serenitystock.com/stocks/STO/SIVE.ST",
+      "post_url": "https://x.com/aleabitoreddit/status/2133222552076243411",
+      "company_name": "",
+      "stance_changed": false,
+      "new_mention_since_previous": true,
+      "changed_since_previous": true,
+      "new_since_previous": false,
+      "previous_stance": null,
+      "mentions_delta": 2,
+      "stance_history": [
+        {
+          "observed_at_utc": "2026-11-03T11:56:43+00:00",
+          "from": "bullish",
+          "to": "neutral"
+        },
+        {
+          "observed_at_utc": "2026-11-04T23:51:55+00:00",
+          "from": "neutral",
+          "to": "bullish"
+        },
+        {
+          "observed_at_utc": "2026-11-24T06:09:31+00:00",
+          "from": "bullish",
+          "to": "unclear"
+        },
+        {
+          "observed_at_utc": "2026-11-27T15:06:06+00:00",
+          "from": "unclear",
+          "to": "neutral"
+        },
+        {
+          "observed_at_utc": "2026-11-29T14:15:39+00:00",
+          "from": "neutral",
+          "to": "bullish"
+        }
+      ],
+      "price": {
+        "latest_close": 12.24,
+        "latest_date": "2026-12-16",
+        "first_close": 4.18,
+        "first_price_date": "2025-12-23",
+        "return_pct": 192.82,
+        "currency": "USD",
+        "basis": "unadjusted_daily_close",
+        "provider": "Yahoo Finance (unofficial via yfinance)",
+        "fetched_utc": "2026-12-16T10:13:08+00:00"
+      },
+      "summary_ko": "저자는 TrendForce의 AI 시대 EML 및 CW-DFB 칩에 대한 압도적인 수요 전망을 고려할 때 SIVE의 생산 능력을 CW DFB 레이저 3억 개로 확대하는 것이 더 합리적이라고 제안합니다."
+    },
+    {
+      "ticker": "JBL",
+      "stance": "bullish",
+      "summary_en": "Author highlights JBL's FY27 AI-related revenue growth guidance rising from +54% to +92% and questions the narrative of an AI slowdown.",
+      "mentions": 75,
+      "last_seen": "Dec 16, 2026, 01:38 PM",
+      "first_mention": "Dec 01, 2025, 06:25 PM",
+      "detail_url": "https://serenitystock.com/stocks/NYQ/JBL",
+      "post_url": "https://x.com/aleabitoreddit/status/2133194978893722015",
+      "company_name": "",
+      "stance_changed": true,
+      "new_mention_since_previous": true,
+      "changed_since_previous": true,
+      "new_since_previous": false,
+      "previous_stance": "neutral",
+      "mentions_delta": 4,
+      "stance_history": [
+        {
+          "observed_at_utc": "2026-12-16T20:17:42+00:00",
+          "from": "neutral",
+          "to": "bullish"
+        }
+      ],
+      "price": {
+        "latest_close": 233.47,
+        "latest_date": "2026-12-14",
+        "first_close": 209.99,
+        "first_price_date": "2025-12-01",
+        "return_pct": 11.18,
+        "currency": "USD",
+        "basis": "unadjusted_daily_close",
+        "provider": "Yahoo Finance (unofficial via yfinance)",
+        "fetched_utc": "2026-12-16T10:12:42+00:00"
+      },
+      "summary_ko": "작성자는 JBL의 2027 회계연도 AI 관련 매출 성장 가이던스가 +54%에서 +92%로 상승한 것을 강조하고 AI 둔화에 대한 주장에 의문을 제기합니다."
     },
     {
       "ticker": "TSLA",
@@ -3815,6 +3938,7 @@
           "to": "neutral"
         }
       ],
+      "summary_ko": "액추에이터와 같은 휴머노이드 구성 요소 ASP가 볼륨이 증가함에 따라 붕괴될 수 있는 사례로 논의되었으며, Optimus의 진화 및 수직 통합과 함께 논의되었습니다.",
       "price": {
         "latest_close": 362.57,
         "latest_date": "2026-12-14",
@@ -3825,8 +3949,7 @@
         "basis": "unadjusted_daily_close",
         "provider": "Yahoo Finance (unofficial via yfinance)",
         "fetched_utc": "2026-12-16T10:13:07+00:00"
-      },
-      "summary_ko": "액추에이터와 같은 휴머노이드 구성 요소 ASP가 볼륨이 증가함에 따라 붕괴될 수 있는 사례로 논의되었으며, Optimus의 진화 및 수직 통합과 함께 논의되었습니다."
+      }
     },
     {
       "ticker": "SOI.PA",
@@ -3856,6 +3979,7 @@
           "to": "bullish"
         }
       ],
+      "summary_ko": "향후 몇 년 동안 독점적 병목 현상이 발생할 것으로 예상됨에 따라 SOI와 같은 반도체 분야에서 대체 위험이 더 낮아 보인다고 주장합니다.",
       "price": {
         "latest_close": 103.7,
         "latest_date": "2026-12-16",
@@ -3866,8 +3990,7 @@
         "basis": "unadjusted_daily_close",
         "provider": "Yahoo Finance (unofficial via yfinance)",
         "fetched_utc": "2026-12-16T10:13:07+00:00"
-      },
-      "summary_ko": "향후 몇 년 동안 독점적 병목 현상이 발생할 것으로 예상됨에 따라 SOI와 같은 반도체 분야에서 대체 위험이 더 낮아 보인다고 주장합니다."
+      }
     },
     {
       "ticker": "SNDK",
@@ -3922,6 +4045,7 @@
           "to": "neutral"
         }
       ],
+      "summary_ko": "ASP 인상의 예로 인용되었으며, 상류 병목 현상 논의에서 예상되는 휴머노이드 부품 ASP 하락과 대조됩니다.",
       "price": {
         "latest_close": 86.2,
         "latest_date": "2026-12-14",
@@ -3932,64 +4056,7 @@
         "basis": "unadjusted_daily_close",
         "provider": "Yahoo Finance (unofficial via yfinance)",
         "fetched_utc": "2026-12-16T10:13:07+00:00"
-      },
-      "summary_ko": "ASP 인상의 예로 인용되었으며, 상류 병목 현상 논의에서 예상되는 휴머노이드 부품 ASP 하락과 대조됩니다."
-    },
-    {
-      "ticker": "SIVE.ST",
-      "stance": "bullish",
-      "summary_en": "Says the optical supercycle is just beginning and highlights SIVE's lasers as part of that thesis.",
-      "mentions": 491,
-      "last_seen": "Dec 14, 2026, 08:11 AM",
-      "first_mention": "Dec 23, 2025, 11:13 PM",
-      "detail_url": "https://serenitystock.com/stocks/STO/SIVE.ST",
-      "post_url": "https://x.com/aleabitoreddit/status/2132387979599712460",
-      "company_name": "",
-      "stance_changed": false,
-      "new_mention_since_previous": false,
-      "changed_since_previous": false,
-      "new_since_previous": false,
-      "previous_stance": null,
-      "mentions_delta": 0,
-      "stance_history": [
-        {
-          "observed_at_utc": "2026-11-03T11:56:43+00:00",
-          "from": "bullish",
-          "to": "neutral"
-        },
-        {
-          "observed_at_utc": "2026-11-04T23:51:55+00:00",
-          "from": "neutral",
-          "to": "bullish"
-        },
-        {
-          "observed_at_utc": "2026-11-24T06:09:31+00:00",
-          "from": "bullish",
-          "to": "unclear"
-        },
-        {
-          "observed_at_utc": "2026-11-27T15:06:06+00:00",
-          "from": "unclear",
-          "to": "neutral"
-        },
-        {
-          "observed_at_utc": "2026-11-29T14:15:39+00:00",
-          "from": "neutral",
-          "to": "bullish"
-        }
-      ],
-      "price": {
-        "latest_close": 12.24,
-        "latest_date": "2026-12-16",
-        "first_close": 4.18,
-        "first_price_date": "2025-12-23",
-        "return_pct": 192.82,
-        "currency": "USD",
-        "basis": "unadjusted_daily_close",
-        "provider": "Yahoo Finance (unofficial via yfinance)",
-        "fetched_utc": "2026-12-16T10:13:08+00:00"
-      },
-      "summary_ko": "광학 슈퍼사이클이 이제 막 시작되었다고 말하며, SIVE의 레이저가 이러한 주장의 일부임을 강조합니다."
+      }
     },
     {
       "ticker": "AXTI",
@@ -4019,6 +4086,7 @@
           "to": "bullish"
         }
       ],
+      "summary_ko": "광학 슈퍼사이클이 이제 막 시작되었다고 말하며, AXTI의 기판이 그 주장의 일부임을 강조합니다.",
       "price": {
         "latest_close": 32.41,
         "latest_date": "2026-12-14",
@@ -4029,8 +4097,7 @@
         "basis": "unadjusted_daily_close",
         "provider": "Yahoo Finance (unofficial via yfinance)",
         "fetched_utc": "2026-12-16T10:13:08+00:00"
-      },
-      "summary_ko": "광학 슈퍼사이클이 이제 막 시작되었다고 말하며, AXTI의 기판이 그 주장의 일부임을 강조합니다."
+      }
     },
     {
       "ticker": "VSAT",
@@ -4055,6 +4122,7 @@
           "to": "neutral"
         }
       ],
+      "summary_ko": "작성자는 Viasat가 Rocket Lab의 5억 9,100만 달러 규모 Flatellite 주문의 상대방이며, 추가로 10억 달러 규모의 위성 매수 청구권을 보유하고 있다고 언급합니다.",
       "price": {
         "latest_close": 62.54,
         "latest_date": "2026-12-14",
@@ -4065,8 +4133,7 @@
         "basis": "unadjusted_daily_close",
         "provider": "Yahoo Finance (unofficial via yfinance)",
         "fetched_utc": "2026-12-16T10:13:08+00:00"
-      },
-      "summary_ko": "작성자는 Viasat가 Rocket Lab의 5억 9,100만 달러 규모 Flatellite 주문의 상대방이며, 추가로 10억 달러 규모의 위성 매수 청구권을 보유하고 있다고 언급합니다."
+      }
     },
     {
       "ticker": "RKLB",
@@ -4101,6 +4168,7 @@
           "to": "bullish"
         }
       ],
+      "summary_ko": "작가는 Rocket Lab이 Viasat로부터 5억 9,100만 달러 규모의 Flatellite 주문을 받았다는 사실을 강조하며 Rocket Lab을 업계에서 가장 독특한 기업 중 하나라고 평가합니다.",
       "price": {
         "latest_close": 56.92,
         "latest_date": "2026-12-14",
@@ -4111,8 +4179,7 @@
         "basis": "unadjusted_daily_close",
         "provider": "Yahoo Finance (unofficial via yfinance)",
         "fetched_utc": "2026-12-16T10:13:08+00:00"
-      },
-      "summary_ko": "작가는 Rocket Lab이 Viasat로부터 5억 9,100만 달러 규모의 Flatellite 주문을 받았다는 사실을 강조하며 Rocket Lab을 업계에서 가장 독특한 기업 중 하나라고 평가합니다."
+      }
     },
     {
       "ticker": "ZVRA",
@@ -7320,36 +7387,6 @@
         "first_close": 78.28,
         "first_price_date": "2026-03-02",
         "return_pct": -7.45,
-        "currency": "USD",
-        "basis": "unadjusted_daily_close",
-        "provider": "Yahoo Finance (unofficial via yfinance)",
-        "fetched_utc": "2026-12-16T10:13:42+00:00"
-      }
-    },
-    {
-      "ticker": "STM",
-      "stance": "neutral",
-      "summary_en": "",
-      "mentions": 4,
-      "first_mention": "Feb 07, 2026",
-      "last_seen": "",
-      "detail_url": "https://serenitystock.com/stocks/NYQ/STM",
-      "post_url": "",
-      "company_name": "STMicroelectronics N.V.",
-      "data_coverage": "performance_table_only",
-      "stance_changed": false,
-      "new_mention_since_previous": false,
-      "changed_since_previous": false,
-      "new_since_previous": false,
-      "previous_stance": null,
-      "mentions_delta": 0,
-      "stance_history": [],
-      "price": {
-        "latest_close": 39.57,
-        "latest_date": "2026-12-14",
-        "first_close": 32.51,
-        "first_price_date": "2026-02-09",
-        "return_pct": 21.72,
         "currency": "USD",
         "basis": "unadjusted_daily_close",
         "provider": "Yahoo Finance (unofficial via yfinance)",
@@ -24685,10 +24722,10 @@
     {
       "date": "2026-12-16",
       "stocks": 788,
-      "bullish": 203,
+      "bullish": 204,
       "bearish": 63,
-      "neutral": 329,
-      "unclear": 71,
+      "neutral": 327,
+      "unclear": 72,
       "watchlist": 92
     }
   ]
