@@ -1,7 +1,7 @@
 {
   "source": "https://serenitystock.com/",
   "source_type": "third_party_archive_snapshot",
-  "last_successful_sync_utc": "2026-12-17T03:15:53+00:00",
+  "last_successful_sync_utc": "2026-12-17T11:41:41+00:00",
   "disclaimer": "Not an official or complete X feed. Changes are between observed archive snapshots, not the date a post was authored.",
   "stocks": [
     {
@@ -1353,47 +1353,6 @@
       }
     },
     {
-      "ticker": "AMD",
-      "stance": "neutral",
-      "summary_en": "AMD is listed with over $20B potential if Anthropic takes the full initial tranche of Helios capacity.",
-      "mentions": 132,
-      "last_seen": "Nov 18, 2026, 06:08 PM",
-      "first_mention": "Sep 24, 2025, 11:36 PM",
-      "detail_url": "https://serenitystock.com/stocks/NMS/AMD",
-      "post_url": "https://x.com/aleabitoreddit/status/2123116246183088517",
-      "company_name": "",
-      "stance_changed": false,
-      "new_mention_since_previous": false,
-      "changed_since_previous": false,
-      "new_since_previous": false,
-      "previous_stance": null,
-      "mentions_delta": 0,
-      "stance_history": [
-        {
-          "observed_at_utc": "2026-11-08T23:45:38+00:00",
-          "from": "neutral",
-          "to": "bullish"
-        },
-        {
-          "observed_at_utc": "2026-11-13T23:49:43+00:00",
-          "from": "bullish",
-          "to": "neutral"
-        }
-      ],
-      "summary_ko": "Anthropic이 Helios 용량의 전체 초기 트랜치를 인수할 경우, AMD는 200억 달러 이상의 잠재력을 가진 것으로 평가됩니다.",
-      "price": {
-        "latest_close": 454.45,
-        "latest_date": "2026-12-16",
-        "first_close": 160.88,
-        "first_price_date": "2025-09-24",
-        "return_pct": 182.48,
-        "currency": "USD",
-        "basis": "unadjusted_daily_close",
-        "provider": "Yahoo Finance (unofficial via yfinance)",
-        "fetched_utc": "2026-12-17T03:16:06+00:00"
-      }
-    },
-    {
       "ticker": "AKAM",
       "stance": "neutral",
       "summary_en": "Akamai, written as 'Akami', is listed with ~$11.6B in Anthropic counterparty deals for CPU cloud.",
@@ -2130,52 +2089,6 @@
       }
     },
     {
-      "ticker": "INTC",
-      "stance": "unclear",
-      "summary_en": "Mentioned only in a historical comparison about AMD being seen as a possible next INTC; no independent stance is expressed.",
-      "mentions": 117,
-      "last_seen": "Nov 06, 2026, 07:24 AM",
-      "first_mention": "Sep 24, 2025, 11:36 PM",
-      "detail_url": "https://serenitystock.com/stocks/NMS/INTC",
-      "post_url": "https://x.com/aleabitoreddit/status/2118605467459199016",
-      "company_name": "",
-      "stance_changed": false,
-      "new_mention_since_previous": false,
-      "changed_since_previous": false,
-      "new_since_previous": false,
-      "previous_stance": null,
-      "mentions_delta": 0,
-      "stance_history": [
-        {
-          "observed_at_utc": "2026-11-02T23:46:49+00:00",
-          "from": "unclear",
-          "to": "bearish"
-        },
-        {
-          "observed_at_utc": "2026-11-04T23:51:55+00:00",
-          "from": "bearish",
-          "to": "bullish"
-        },
-        {
-          "observed_at_utc": "2026-11-06T11:59:23+00:00",
-          "from": "bullish",
-          "to": "unclear"
-        }
-      ],
-      "summary_ko": "AMD가 다음 INTC로 간주될 수 있다는 역사적 비교에서만 언급되며, 독립적인 입장은 표현되지 않습니다.",
-      "price": {
-        "latest_close": 53.65,
-        "latest_date": "2026-12-16",
-        "first_close": 31.22,
-        "first_price_date": "2025-09-24",
-        "return_pct": 71.84,
-        "currency": "USD",
-        "basis": "unadjusted_daily_close",
-        "provider": "Yahoo Finance (unofficial via yfinance)",
-        "fetched_utc": "2026-12-17T03:16:13+00:00"
-      }
-    },
-    {
       "ticker": "GLXY",
       "stance": "bullish",
       "summary_en": "The author highlights GLXY's CEO calling out a valuation disconnect and buying more stock as a vote of confidence.",
@@ -2668,57 +2581,276 @@
       }
     },
     {
-      "ticker": "STM",
-      "stance": "bullish",
-      "summary_en": "Bullish on STM's acquisition of Almae and subsequent multi-billion dollar AWS CW laser contract, with a speculative model of ~$350m-$700m annual revenue at 45%-50% gross margins.",
-      "mentions": 6,
-      "last_seen": "Dec 16, 2026, 11:39 AM",
-      "first_mention": "Feb 07, 2026, 01:44 PM",
-      "detail_url": "https://serenitystock.com/stocks/NYQ/STM",
-      "post_url": "https://x.com/aleabitoreddit/status/2133165183002648984",
+      "ticker": "THALES",
+      "stance": "neutral",
+      "summary_en": "Thales is listed in the author's Trendforce-sourced QC exposure basket under semiconductors & servers with a $58.48B market cap, without further personal commentary.",
+      "mentions": 1,
+      "last_seen": "Dec 17, 2026, 03:25 AM",
+      "first_mention": "Dec 17, 2026, 03:25 AM",
+      "detail_url": "https://serenitystock.com/stocks/UNKNOWN/THALES",
+      "post_url": "https://x.com/aleabitoreddit/status/2133403101831004532",
       "company_name": "",
       "stance_changed": false,
       "new_mention_since_previous": false,
       "changed_since_previous": false,
+      "new_since_previous": true,
+      "previous_stance": null,
+      "mentions_delta": null,
+      "stance_history": [],
+      "summary_ko": "Thales는 추가적인 개인적 의견 없이 반도체 및 서버 부문에서 시가총액 584억 8,000만 달러로 저자의 Trendforce 출처 QC 노출 바스켓에 등재되어 있습니다."
+    },
+    {
+      "ticker": "RMBS",
+      "stance": "neutral",
+      "summary_en": "Rambus is listed in the author's Trendforce-sourced QC exposure basket under semiconductors & servers with a $9.42B market cap, without further personal commentary.",
+      "mentions": 6,
+      "last_seen": "Dec 17, 2026, 03:25 AM",
+      "first_mention": "Jan 22, 2026, 03:09 PM",
+      "detail_url": "https://serenitystock.com/stocks/NMS/RMBS",
+      "post_url": "https://x.com/aleabitoreddit/status/2133403101831004532",
+      "company_name": "",
+      "stance_changed": false,
+      "new_mention_since_previous": true,
+      "changed_since_previous": true,
       "new_since_previous": false,
       "previous_stance": null,
-      "mentions_delta": 0,
-      "stance_history": [
-        {
-          "observed_at_utc": "2026-12-16T20:17:42+00:00",
-          "from": "neutral",
-          "to": "bullish"
-        }
-      ],
-      "summary_ko": "STM의 Almae 인수 및 후속 AWS CW 레이저 계약(수십억 달러 규모)에 대해 낙관적이며, 45%~50%의 매출총이익률로 연간 매출액이 약 3억 5천만~7억 달러에 달할 것으로 추정되는 모델을 제시합니다.",
+      "mentions_delta": 1,
+      "stance_history": [],
       "price": {
-        "latest_close": 43.84,
+        "latest_close": 87.92,
         "latest_date": "2026-12-16",
-        "first_close": 32.51,
-        "first_price_date": "2026-02-09",
-        "return_pct": 34.85,
+        "first_close": 124.77,
+        "first_price_date": "2026-01-22",
+        "return_pct": -29.53,
         "currency": "USD",
         "basis": "unadjusted_daily_close",
         "provider": "Yahoo Finance (unofficial via yfinance)",
-        "fetched_utc": "2026-12-17T03:16:17+00:00"
-      }
+        "fetched_utc": "2026-12-17T03:17:19+00:00"
+      },
+      "summary_ko": "Rambus는 추가적인 개인적 의견 없이 반도체 및 서버 부문에서 시가총액 94억 2천만 달러로 저자가 Trendforce에서 제공한 QC 익스포저 바스켓에 포함시켰습니다."
     },
     {
-      "ticker": "MRVL",
-      "stance": "unclear",
-      "summary_en": "Mentions MRVL only in passing as part of a vertical integration trend alongside LITE; no specific investment stance is given.",
-      "mentions": 205,
-      "last_seen": "Dec 16, 2026, 11:39 AM",
-      "first_mention": "Aug 25, 2025, 08:41 PM",
-      "detail_url": "https://serenitystock.com/stocks/NMS/MRVL",
-      "post_url": "https://x.com/aleabitoreddit/status/2133165183002648984",
+      "ticker": "NXP",
+      "stance": "neutral",
+      "summary_en": "NXP Semiconductors is listed in the author's Trendforce-sourced QC exposure basket under semiconductors & servers with a $63.68B market cap, without further personal commentary.",
+      "mentions": 1,
+      "last_seen": "Dec 17, 2026, 03:25 AM",
+      "first_mention": "Dec 17, 2026, 03:25 AM",
+      "detail_url": "https://serenitystock.com/stocks/UNKNOWN/NXP",
+      "post_url": "https://x.com/aleabitoreddit/status/2133403101831004532",
       "company_name": "",
       "stance_changed": false,
       "new_mention_since_previous": false,
       "changed_since_previous": false,
+      "new_since_previous": true,
+      "previous_stance": null,
+      "mentions_delta": null,
+      "stance_history": [],
+      "price": {
+        "latest_close": 12.74,
+        "latest_date": "2026-12-16",
+        "first_close": null,
+        "first_price_date": null,
+        "return_pct": null,
+        "currency": "USD",
+        "basis": "unadjusted_daily_close",
+        "provider": "Yahoo Finance (unofficial via yfinance)",
+        "fetched_utc": "2026-12-17T11:41:46+00:00"
+      },
+      "summary_ko": "NXP Semiconductors는 추가적인 개인적 의견 없이 반도체 및 서버 부문에서 시가총액 636억 8,000만 달러로 저자가 Trendforce에서 제공한 QC 노출 바스켓에 등재되어 있습니다."
+    },
+    {
+      "ticker": "NVDA",
+      "stance": "neutral",
+      "summary_en": "Nvidia is listed in the author's Trendforce-sourced QC exposure basket under semiconductors & servers with a $2.97T market cap, without further personal commentary.",
+      "mentions": 483,
+      "last_seen": "Dec 17, 2026, 03:25 AM",
+      "first_mention": "Aug 25, 2025, 08:41 PM",
+      "detail_url": "https://serenitystock.com/stocks/NMS/NVDA",
+      "post_url": "https://x.com/aleabitoreddit/status/2133403101831004532",
+      "company_name": "엔비디아 (NVIDIA)",
+      "stance_changed": false,
+      "new_mention_since_previous": true,
+      "changed_since_previous": true,
       "new_since_previous": false,
       "previous_stance": null,
-      "mentions_delta": 0,
+      "mentions_delta": 1,
+      "stance_history": [
+        {
+          "observed_at_utc": "2026-11-02T23:46:49+00:00",
+          "from": "bullish",
+          "to": "unclear"
+        },
+        {
+          "observed_at_utc": "2026-11-03T23:48:06+00:00",
+          "from": "unclear",
+          "to": "neutral"
+        },
+        {
+          "observed_at_utc": "2026-11-04T11:59:59+00:00",
+          "from": "neutral",
+          "to": "bullish"
+        },
+        {
+          "observed_at_utc": "2026-11-04T23:51:55+00:00",
+          "from": "bullish",
+          "to": "neutral"
+        },
+        {
+          "observed_at_utc": "2026-11-06T11:59:23+00:00",
+          "from": "neutral",
+          "to": "unclear"
+        },
+        {
+          "observed_at_utc": "2026-11-07T23:45:09+00:00",
+          "from": "unclear",
+          "to": "neutral"
+        },
+        {
+          "observed_at_utc": "2026-11-09T06:18:52+00:00",
+          "from": "neutral",
+          "to": "bullish"
+        },
+        {
+          "observed_at_utc": "2026-11-09T12:06:22+00:00",
+          "from": "bullish",
+          "to": "unclear"
+        },
+        {
+          "observed_at_utc": "2026-11-10T23:46:34+00:00",
+          "from": "unclear",
+          "to": "neutral"
+        },
+        {
+          "observed_at_utc": "2026-11-12T06:14:55+00:00",
+          "from": "neutral",
+          "to": "unclear"
+        },
+        {
+          "observed_at_utc": "2026-11-12T12:07:42+00:00",
+          "from": "unclear",
+          "to": "bullish"
+        },
+        {
+          "observed_at_utc": "2026-11-12T23:53:52+00:00",
+          "from": "bullish",
+          "to": "bearish"
+        },
+        {
+          "observed_at_utc": "2026-11-13T23:49:43+00:00",
+          "from": "bearish",
+          "to": "unclear"
+        },
+        {
+          "observed_at_utc": "2026-11-14T05:58:50+00:00",
+          "from": "unclear",
+          "to": "neutral"
+        },
+        {
+          "observed_at_utc": "2026-11-15T11:52:16+00:00",
+          "from": "neutral",
+          "to": "unclear"
+        },
+        {
+          "observed_at_utc": "2026-11-15T23:54:44+00:00",
+          "from": "unclear",
+          "to": "bullish"
+        },
+        {
+          "observed_at_utc": "2026-11-16T23:52:45+00:00",
+          "from": "bullish",
+          "to": "bearish"
+        },
+        {
+          "observed_at_utc": "2026-11-17T23:58:12+00:00",
+          "from": "bearish",
+          "to": "bullish"
+        },
+        {
+          "observed_at_utc": "2026-11-18T23:58:49+00:00",
+          "from": "bullish",
+          "to": "unclear"
+        },
+        {
+          "observed_at_utc": "2026-11-20T06:17:05+00:00",
+          "from": "unclear",
+          "to": "bearish"
+        },
+        {
+          "observed_at_utc": "2026-11-22T23:52:54+00:00",
+          "from": "bearish",
+          "to": "bullish"
+        },
+        {
+          "observed_at_utc": "2026-11-23T12:05:18+00:00",
+          "from": "bullish",
+          "to": "neutral"
+        },
+        {
+          "observed_at_utc": "2026-11-23T23:59:24+00:00",
+          "from": "neutral",
+          "to": "bullish"
+        },
+        {
+          "observed_at_utc": "2026-11-25T23:59:01+00:00",
+          "from": "bullish",
+          "to": "unclear"
+        },
+        {
+          "observed_at_utc": "2026-11-26T06:08:32+00:00",
+          "from": "unclear",
+          "to": "neutral"
+        },
+        {
+          "observed_at_utc": "2026-11-28T14:13:27+00:00",
+          "from": "neutral",
+          "to": "bearish"
+        },
+        {
+          "observed_at_utc": "2026-11-29T14:15:39+00:00",
+          "from": "bearish",
+          "to": "neutral"
+        },
+        {
+          "observed_at_utc": "2026-12-15T16:49:30+00:00",
+          "from": "neutral",
+          "to": "unclear"
+        },
+        {
+          "observed_at_utc": "2026-12-16T10:12:36+00:00",
+          "from": "unclear",
+          "to": "neutral"
+        }
+      ],
+      "price": {
+        "latest_close": 123.28,
+        "latest_date": "2026-12-16",
+        "first_close": 179.81,
+        "first_price_date": "2025-08-25",
+        "return_pct": -31.44,
+        "currency": "USD",
+        "basis": "unadjusted_daily_close",
+        "provider": "Yahoo Finance (unofficial via yfinance)",
+        "fetched_utc": "2026-12-17T03:16:19+00:00"
+      },
+      "summary_ko": "Nvidia는 추가적인 개인적 의견 없이 반도체 및 서버 부문에서 시가총액 2.97조 달러로 저자의 Trendforce 출처 QC 노출 바스켓에 등재되어 있습니다."
+    },
+    {
+      "ticker": "MRVL",
+      "stance": "neutral",
+      "summary_en": "Marvell is listed in the author's Trendforce-sourced QC exposure basket under semiconductors & servers with a $139.77B market cap, without further personal commentary.",
+      "mentions": 206,
+      "last_seen": "Dec 17, 2026, 03:25 AM",
+      "first_mention": "Aug 25, 2025, 08:41 PM",
+      "detail_url": "https://serenitystock.com/stocks/NMS/MRVL",
+      "post_url": "https://x.com/aleabitoreddit/status/2133403101831004532",
+      "company_name": "",
+      "stance_changed": true,
+      "new_mention_since_previous": true,
+      "changed_since_previous": true,
+      "new_since_previous": false,
+      "previous_stance": "unclear",
+      "mentions_delta": 1,
       "stance_history": [
         {
           "observed_at_utc": "2026-10-30T11:52:23+00:00",
@@ -2754,9 +2886,13 @@
           "observed_at_utc": "2026-12-16T20:17:42+00:00",
           "from": "neutral",
           "to": "unclear"
+        },
+        {
+          "observed_at_utc": "2026-12-17T11:41:41+00:00",
+          "from": "unclear",
+          "to": "neutral"
         }
       ],
-      "summary_ko": "LITE와 함께 수직 통합 추세의 일환으로 MRVL을 언급할 뿐 구체적인 투자 입장은 제시하지 않습니다.",
       "price": {
         "latest_close": 159.15,
         "latest_date": "2026-12-16",
@@ -2767,6 +2903,280 @@
         "basis": "unadjusted_daily_close",
         "provider": "Yahoo Finance (unofficial via yfinance)",
         "fetched_utc": "2026-12-17T03:16:18+00:00"
+      },
+      "summary_ko": "마벨은 Trendforce에서 제공한 저자의 QC 익스포저 바스켓에 반도체 및 서버 부문으로 등재되어 있으며, 시가총액은 1,397억 7천만 달러입니다. 이에 대한 추가적인 개인적 의견은 없습니다."
+    },
+    {
+      "ticker": "LSCC",
+      "stance": "neutral",
+      "summary_en": "Lattice Semiconductor is listed in the author's Trendforce-sourced QC exposure basket under semiconductors & servers with a $24.25B market cap, without further personal commentary.",
+      "mentions": 3,
+      "last_seen": "Dec 17, 2026, 03:25 AM",
+      "first_mention": "Jan 16, 2026, 07:57 AM",
+      "detail_url": "https://serenitystock.com/stocks/NMS/LSCC",
+      "post_url": "https://x.com/aleabitoreddit/status/2133403101831004532",
+      "company_name": "",
+      "stance_changed": false,
+      "new_mention_since_previous": true,
+      "changed_since_previous": true,
+      "new_since_previous": false,
+      "previous_stance": null,
+      "mentions_delta": 1,
+      "stance_history": [],
+      "price": {
+        "latest_close": 170.5,
+        "latest_date": "2026-12-16",
+        "first_close": 83.22,
+        "first_price_date": "2026-01-16",
+        "return_pct": 104.88,
+        "currency": "USD",
+        "basis": "unadjusted_daily_close",
+        "provider": "Yahoo Finance (unofficial via yfinance)",
+        "fetched_utc": "2026-12-17T03:17:59+00:00"
+      },
+      "summary_ko": "Lattice Semiconductor는 추가적인 개인적 의견 없이 반도체 및 서버 부문에서 시가총액 242억 5천만 달러로 저자가 Trendforce에서 제공한 QC 노출 바스켓에 등재되어 있습니다."
+    },
+    {
+      "ticker": "INTC",
+      "stance": "neutral",
+      "summary_en": "Intel is listed in the author's Trendforce-sourced QC exposure basket under semiconductors & servers with a $285.15B market cap, without further personal commentary.",
+      "mentions": 119,
+      "last_seen": "Dec 17, 2026, 03:25 AM",
+      "first_mention": "Sep 24, 2025, 11:36 PM",
+      "detail_url": "https://serenitystock.com/stocks/NMS/INTC",
+      "post_url": "https://x.com/aleabitoreddit/status/2133403101831004532",
+      "company_name": "",
+      "stance_changed": true,
+      "new_mention_since_previous": true,
+      "changed_since_previous": true,
+      "new_since_previous": false,
+      "previous_stance": "unclear",
+      "mentions_delta": 2,
+      "stance_history": [
+        {
+          "observed_at_utc": "2026-11-02T23:46:49+00:00",
+          "from": "unclear",
+          "to": "bearish"
+        },
+        {
+          "observed_at_utc": "2026-11-04T23:51:55+00:00",
+          "from": "bearish",
+          "to": "bullish"
+        },
+        {
+          "observed_at_utc": "2026-11-06T11:59:23+00:00",
+          "from": "bullish",
+          "to": "unclear"
+        },
+        {
+          "observed_at_utc": "2026-12-17T11:41:41+00:00",
+          "from": "unclear",
+          "to": "neutral"
+        }
+      ],
+      "price": {
+        "latest_close": 53.65,
+        "latest_date": "2026-12-16",
+        "first_close": 31.22,
+        "first_price_date": "2025-09-24",
+        "return_pct": 71.84,
+        "currency": "USD",
+        "basis": "unadjusted_daily_close",
+        "provider": "Yahoo Finance (unofficial via yfinance)",
+        "fetched_utc": "2026-12-17T03:16:13+00:00"
+      },
+      "summary_ko": "Intel은 추가적인 개인적 의견 없이 반도체 및 서버 부문에서 시가총액 2,851억 5,000만 달러로 저자의 Trendforce 출처 QC 노출 바스켓에 등재되어 있습니다."
+    },
+    {
+      "ticker": "INFINEON",
+      "stance": "neutral",
+      "summary_en": "Infineon is listed in the author's Trendforce-sourced QC exposure basket under semiconductors & servers with a $62.92B market cap, without further personal commentary.",
+      "mentions": 1,
+      "last_seen": "Dec 17, 2026, 03:25 AM",
+      "first_mention": "Dec 17, 2026, 03:25 AM",
+      "detail_url": "https://serenitystock.com/stocks/UNKNOWN/INFINEON",
+      "post_url": "https://x.com/aleabitoreddit/status/2133403101831004532",
+      "company_name": "",
+      "stance_changed": false,
+      "new_mention_since_previous": false,
+      "changed_since_previous": false,
+      "new_since_previous": true,
+      "previous_stance": null,
+      "mentions_delta": null,
+      "stance_history": [],
+      "summary_ko": "Infineon은 추가적인 개인적 의견 없이 반도체 및 서버 부문에서 시가총액 629억 2,000만 달러로 저자의 Trendforce 출처 QC 노출 바스켓에 등재되어 있습니다."
+    },
+    {
+      "ticker": "FTNT",
+      "stance": "neutral",
+      "summary_en": "Fortinet is listed in the author's Trendforce-sourced QC exposure basket under networking equipment with a $127.94B market cap, without further personal commentary.",
+      "mentions": 1,
+      "last_seen": "Dec 17, 2026, 03:25 AM",
+      "first_mention": "Dec 17, 2026, 03:25 AM",
+      "detail_url": "https://serenitystock.com/stocks/NMS/FTNT",
+      "post_url": "https://x.com/aleabitoreddit/status/2133403101831004532",
+      "company_name": "",
+      "stance_changed": false,
+      "new_mention_since_previous": false,
+      "changed_since_previous": false,
+      "new_since_previous": true,
+      "previous_stance": null,
+      "mentions_delta": null,
+      "stance_history": [],
+      "price": {
+        "latest_close": 174.13,
+        "latest_date": "2026-12-16",
+        "first_close": null,
+        "first_price_date": null,
+        "return_pct": null,
+        "currency": "USD",
+        "basis": "unadjusted_daily_close",
+        "provider": "Yahoo Finance (unofficial via yfinance)",
+        "fetched_utc": "2026-12-17T11:41:47+00:00"
+      },
+      "summary_ko": "Fortinet은 추가적인 개인적 의견 없이 네트워킹 장비 부문에서 시가총액 1,279억 4,000만 달러로 저자의 Trendforce 출처 QC 노출 바스켓에 등재되어 있습니다."
+    },
+    {
+      "ticker": "CSCO",
+      "stance": "neutral",
+      "summary_en": "Cisco is listed in the author's Trendforce-sourced QC exposure basket under networking equipment with a $473.69B market cap, without further personal commentary.",
+      "mentions": 4,
+      "last_seen": "Dec 17, 2026, 03:25 AM",
+      "first_mention": "Feb 15, 2026, 09:54 AM",
+      "detail_url": "https://serenitystock.com/stocks/NMS/CSCO",
+      "post_url": "https://x.com/aleabitoreddit/status/2133403101831004532",
+      "company_name": "",
+      "stance_changed": false,
+      "new_mention_since_previous": true,
+      "changed_since_previous": true,
+      "new_since_previous": false,
+      "previous_stance": null,
+      "mentions_delta": 1,
+      "stance_history": [],
+      "price": {
+        "latest_close": 120.15,
+        "latest_date": "2026-12-16",
+        "first_close": 76.85,
+        "first_price_date": "2026-02-17",
+        "return_pct": 56.34,
+        "currency": "USD",
+        "basis": "unadjusted_daily_close",
+        "provider": "Yahoo Finance (unofficial via yfinance)",
+        "fetched_utc": "2026-12-17T03:18:56+00:00"
+      },
+      "summary_ko": "Cisco는 Trendforce에서 제공한 저자의 QC 노출 바스켓에 네트워킹 장비 부문으로 시가총액 4,736억 9,000만 달러로 등재되어 있으며, 추가적인 개인적 의견은 없습니다."
+    },
+    {
+      "ticker": "ANET",
+      "stance": "neutral",
+      "summary_en": "Arista Networks is listed in the author's Trendforce-sourced QC exposure basket under networking equipment with a $257.87B market cap, without further personal commentary.",
+      "mentions": 4,
+      "last_seen": "Dec 17, 2026, 03:25 AM",
+      "first_mention": "Dec 01, 2025, 05:21 PM",
+      "detail_url": "https://serenitystock.com/stocks/NYQ/ANET",
+      "post_url": "https://x.com/aleabitoreddit/status/2133403101831004532",
+      "company_name": "",
+      "stance_changed": true,
+      "new_mention_since_previous": true,
+      "changed_since_previous": true,
+      "new_since_previous": false,
+      "previous_stance": "bullish",
+      "mentions_delta": 1,
+      "stance_history": [
+        {
+          "observed_at_utc": "2026-12-17T11:41:41+00:00",
+          "from": "bullish",
+          "to": "neutral"
+        }
+      ],
+      "price": {
+        "latest_close": 204.11,
+        "latest_date": "2026-12-16",
+        "first_close": 128.11,
+        "first_price_date": "2025-12-01",
+        "return_pct": 59.32,
+        "currency": "USD",
+        "basis": "unadjusted_daily_close",
+        "provider": "Yahoo Finance (unofficial via yfinance)",
+        "fetched_utc": "2026-12-17T03:19:29+00:00"
+      },
+      "summary_ko": "Arista Networks는 추가적인 개인적 의견 없이 네트워킹 장비 부문에서 시가총액 2,578억 7,000만 달러로 저자의 Trendforce 출처 QC 익스포저 바스켓에 등재되어 있습니다."
+    },
+    {
+      "ticker": "AMD",
+      "stance": "neutral",
+      "summary_en": "AMD is listed in the author's Trendforce-sourced QC exposure basket under semiconductors & servers with a $752.71B market cap, without further personal commentary.",
+      "mentions": 135,
+      "last_seen": "Dec 17, 2026, 03:25 AM",
+      "first_mention": "Sep 24, 2025, 11:36 PM",
+      "detail_url": "https://serenitystock.com/stocks/NMS/AMD",
+      "post_url": "https://x.com/aleabitoreddit/status/2133403101831004532",
+      "company_name": "",
+      "stance_changed": false,
+      "new_mention_since_previous": true,
+      "changed_since_previous": true,
+      "new_since_previous": false,
+      "previous_stance": null,
+      "mentions_delta": 3,
+      "stance_history": [
+        {
+          "observed_at_utc": "2026-11-08T23:45:38+00:00",
+          "from": "neutral",
+          "to": "bullish"
+        },
+        {
+          "observed_at_utc": "2026-11-13T23:49:43+00:00",
+          "from": "bullish",
+          "to": "neutral"
+        }
+      ],
+      "price": {
+        "latest_close": 454.45,
+        "latest_date": "2026-12-16",
+        "first_close": 160.88,
+        "first_price_date": "2025-09-24",
+        "return_pct": 182.48,
+        "currency": "USD",
+        "basis": "unadjusted_daily_close",
+        "provider": "Yahoo Finance (unofficial via yfinance)",
+        "fetched_utc": "2026-12-17T03:16:06+00:00"
+      },
+      "summary_ko": "AMD는 추가적인 개인적 의견 없이 반도체 및 서버 부문에서 시가총액 7,527억 1,000만 달러로 저자의 Trendforce 출처 QC 익스포저 바스켓에 등재되어 있습니다."
+    },
+    {
+      "ticker": "STM",
+      "stance": "bullish",
+      "summary_en": "Bullish on STM's acquisition of Almae and subsequent multi-billion dollar AWS CW laser contract, with a speculative model of ~$350m-$700m annual revenue at 45%-50% gross margins.",
+      "mentions": 6,
+      "last_seen": "Dec 16, 2026, 11:39 AM",
+      "first_mention": "Feb 07, 2026, 01:44 PM",
+      "detail_url": "https://serenitystock.com/stocks/NYQ/STM",
+      "post_url": "https://x.com/aleabitoreddit/status/2133165183002648984",
+      "company_name": "",
+      "stance_changed": false,
+      "new_mention_since_previous": false,
+      "changed_since_previous": false,
+      "new_since_previous": false,
+      "previous_stance": null,
+      "mentions_delta": 0,
+      "stance_history": [
+        {
+          "observed_at_utc": "2026-12-16T20:17:42+00:00",
+          "from": "neutral",
+          "to": "bullish"
+        }
+      ],
+      "summary_ko": "STM의 Almae 인수 및 후속 AWS CW 레이저 계약(수십억 달러 규모)에 대해 낙관적이며, 45%~50%의 매출총이익률로 연간 매출액이 약 3억 5천만~7억 달러에 달할 것으로 추정되는 모델을 제시합니다.",
+      "price": {
+        "latest_close": 43.84,
+        "latest_date": "2026-12-16",
+        "first_close": 32.51,
+        "first_price_date": "2026-02-09",
+        "return_pct": 34.85,
+        "currency": "USD",
+        "basis": "unadjusted_daily_close",
+        "provider": "Yahoo Finance (unofficial via yfinance)",
+        "fetched_utc": "2026-12-17T03:16:17+00:00"
       }
     },
     {
@@ -3073,182 +3483,6 @@
         "first_close": 254.19,
         "first_price_date": "2026-01-06",
         "return_pct": 9.93,
-        "currency": "USD",
-        "basis": "unadjusted_daily_close",
-        "provider": "Yahoo Finance (unofficial via yfinance)",
-        "fetched_utc": "2026-12-17T03:16:19+00:00"
-      }
-    },
-    {
-      "ticker": "NVDA",
-      "stance": "neutral",
-      "summary_en": "NVDA is mentioned as providing private placement financing to Coherent and Lumentum.",
-      "mentions": 482,
-      "last_seen": "Dec 16, 2026, 06:57 AM",
-      "first_mention": "Aug 25, 2025, 08:41 PM",
-      "detail_url": "https://serenitystock.com/stocks/NMS/NVDA",
-      "post_url": "https://x.com/aleabitoreddit/status/2133094156968874102",
-      "company_name": "엔비디아 (NVIDIA)",
-      "stance_changed": false,
-      "new_mention_since_previous": false,
-      "changed_since_previous": false,
-      "new_since_previous": false,
-      "previous_stance": null,
-      "mentions_delta": 0,
-      "stance_history": [
-        {
-          "observed_at_utc": "2026-11-02T23:46:49+00:00",
-          "from": "bullish",
-          "to": "unclear"
-        },
-        {
-          "observed_at_utc": "2026-11-03T23:48:06+00:00",
-          "from": "unclear",
-          "to": "neutral"
-        },
-        {
-          "observed_at_utc": "2026-11-04T11:59:59+00:00",
-          "from": "neutral",
-          "to": "bullish"
-        },
-        {
-          "observed_at_utc": "2026-11-04T23:51:55+00:00",
-          "from": "bullish",
-          "to": "neutral"
-        },
-        {
-          "observed_at_utc": "2026-11-06T11:59:23+00:00",
-          "from": "neutral",
-          "to": "unclear"
-        },
-        {
-          "observed_at_utc": "2026-11-07T23:45:09+00:00",
-          "from": "unclear",
-          "to": "neutral"
-        },
-        {
-          "observed_at_utc": "2026-11-09T06:18:52+00:00",
-          "from": "neutral",
-          "to": "bullish"
-        },
-        {
-          "observed_at_utc": "2026-11-09T12:06:22+00:00",
-          "from": "bullish",
-          "to": "unclear"
-        },
-        {
-          "observed_at_utc": "2026-11-10T23:46:34+00:00",
-          "from": "unclear",
-          "to": "neutral"
-        },
-        {
-          "observed_at_utc": "2026-11-12T06:14:55+00:00",
-          "from": "neutral",
-          "to": "unclear"
-        },
-        {
-          "observed_at_utc": "2026-11-12T12:07:42+00:00",
-          "from": "unclear",
-          "to": "bullish"
-        },
-        {
-          "observed_at_utc": "2026-11-12T23:53:52+00:00",
-          "from": "bullish",
-          "to": "bearish"
-        },
-        {
-          "observed_at_utc": "2026-11-13T23:49:43+00:00",
-          "from": "bearish",
-          "to": "unclear"
-        },
-        {
-          "observed_at_utc": "2026-11-14T05:58:50+00:00",
-          "from": "unclear",
-          "to": "neutral"
-        },
-        {
-          "observed_at_utc": "2026-11-15T11:52:16+00:00",
-          "from": "neutral",
-          "to": "unclear"
-        },
-        {
-          "observed_at_utc": "2026-11-15T23:54:44+00:00",
-          "from": "unclear",
-          "to": "bullish"
-        },
-        {
-          "observed_at_utc": "2026-11-16T23:52:45+00:00",
-          "from": "bullish",
-          "to": "bearish"
-        },
-        {
-          "observed_at_utc": "2026-11-17T23:58:12+00:00",
-          "from": "bearish",
-          "to": "bullish"
-        },
-        {
-          "observed_at_utc": "2026-11-18T23:58:49+00:00",
-          "from": "bullish",
-          "to": "unclear"
-        },
-        {
-          "observed_at_utc": "2026-11-20T06:17:05+00:00",
-          "from": "unclear",
-          "to": "bearish"
-        },
-        {
-          "observed_at_utc": "2026-11-22T23:52:54+00:00",
-          "from": "bearish",
-          "to": "bullish"
-        },
-        {
-          "observed_at_utc": "2026-11-23T12:05:18+00:00",
-          "from": "bullish",
-          "to": "neutral"
-        },
-        {
-          "observed_at_utc": "2026-11-23T23:59:24+00:00",
-          "from": "neutral",
-          "to": "bullish"
-        },
-        {
-          "observed_at_utc": "2026-11-25T23:59:01+00:00",
-          "from": "bullish",
-          "to": "unclear"
-        },
-        {
-          "observed_at_utc": "2026-11-26T06:08:32+00:00",
-          "from": "unclear",
-          "to": "neutral"
-        },
-        {
-          "observed_at_utc": "2026-11-28T14:13:27+00:00",
-          "from": "neutral",
-          "to": "bearish"
-        },
-        {
-          "observed_at_utc": "2026-11-29T14:15:39+00:00",
-          "from": "bearish",
-          "to": "neutral"
-        },
-        {
-          "observed_at_utc": "2026-12-15T16:49:30+00:00",
-          "from": "neutral",
-          "to": "unclear"
-        },
-        {
-          "observed_at_utc": "2026-12-16T10:12:36+00:00",
-          "from": "unclear",
-          "to": "neutral"
-        }
-      ],
-      "summary_ko": "NVDA는 Coherent와 Lumentum에 사모 투자 자금을 제공하는 것으로 언급됩니다.",
-      "price": {
-        "latest_close": 123.28,
-        "latest_date": "2026-12-16",
-        "first_close": 179.81,
-        "first_price_date": "2025-08-25",
-        "return_pct": -31.44,
         "currency": "USD",
         "basis": "unadjusted_daily_close",
         "provider": "Yahoo Finance (unofficial via yfinance)",
@@ -9480,36 +9714,6 @@
       }
     },
     {
-      "ticker": "RMBS",
-      "stance": "neutral",
-      "summary_en": "",
-      "mentions": 5,
-      "first_mention": "Jan 22, 2026",
-      "last_seen": "",
-      "detail_url": "https://serenitystock.com/stocks/NMS/RMBS",
-      "post_url": "",
-      "company_name": "Rambus Inc.",
-      "data_coverage": "performance_table_only",
-      "stance_changed": false,
-      "new_mention_since_previous": false,
-      "changed_since_previous": false,
-      "new_since_previous": false,
-      "previous_stance": null,
-      "mentions_delta": 0,
-      "stance_history": [],
-      "price": {
-        "latest_close": 87.92,
-        "latest_date": "2026-12-16",
-        "first_close": 124.77,
-        "first_price_date": "2026-01-22",
-        "return_pct": -29.53,
-        "currency": "USD",
-        "basis": "unadjusted_daily_close",
-        "provider": "Yahoo Finance (unofficial via yfinance)",
-        "fetched_utc": "2026-12-17T03:17:19+00:00"
-      }
-    },
-    {
       "ticker": "RKT",
       "stance": "bullish",
       "summary_en": "",
@@ -13462,36 +13666,6 @@
         "first_close": 36.08,
         "first_price_date": "2025-09-24",
         "return_pct": 17.07,
-        "currency": "USD",
-        "basis": "unadjusted_daily_close",
-        "provider": "Yahoo Finance (unofficial via yfinance)",
-        "fetched_utc": "2026-12-17T03:17:59+00:00"
-      }
-    },
-    {
-      "ticker": "LSCC",
-      "stance": "neutral",
-      "summary_en": "",
-      "mentions": 2,
-      "first_mention": "Jan 16, 2026",
-      "last_seen": "",
-      "detail_url": "https://serenitystock.com/stocks/NMS/LSCC",
-      "post_url": "",
-      "company_name": "Lattice Semiconductor Corporation",
-      "data_coverage": "performance_table_only",
-      "stance_changed": false,
-      "new_mention_since_previous": false,
-      "changed_since_previous": false,
-      "new_since_previous": false,
-      "previous_stance": null,
-      "mentions_delta": 0,
-      "stance_history": [],
-      "price": {
-        "latest_close": 170.5,
-        "latest_date": "2026-12-16",
-        "first_close": 83.22,
-        "first_price_date": "2026-01-16",
-        "return_pct": 104.88,
         "currency": "USD",
         "basis": "unadjusted_daily_close",
         "provider": "Yahoo Finance (unofficial via yfinance)",
@@ -19209,36 +19383,6 @@
       }
     },
     {
-      "ticker": "CSCO",
-      "stance": "neutral",
-      "summary_en": "",
-      "mentions": 3,
-      "first_mention": "Feb 15, 2026",
-      "last_seen": "",
-      "detail_url": "https://serenitystock.com/stocks/NMS/CSCO",
-      "post_url": "",
-      "company_name": "Cisco Systems, Inc.",
-      "data_coverage": "performance_table_only",
-      "stance_changed": false,
-      "new_mention_since_previous": false,
-      "changed_since_previous": false,
-      "new_since_previous": false,
-      "previous_stance": null,
-      "mentions_delta": 0,
-      "stance_history": [],
-      "price": {
-        "latest_close": 120.15,
-        "latest_date": "2026-12-16",
-        "first_close": 76.85,
-        "first_price_date": "2026-02-17",
-        "return_pct": 56.34,
-        "currency": "USD",
-        "basis": "unadjusted_daily_close",
-        "provider": "Yahoo Finance (unofficial via yfinance)",
-        "fetched_utc": "2026-12-17T03:18:56+00:00"
-      }
-    },
-    {
       "ticker": "CRVW",
       "stance": "neutral",
       "summary_en": "",
@@ -22470,36 +22614,6 @@
       }
     },
     {
-      "ticker": "ANET",
-      "stance": "bullish",
-      "summary_en": "",
-      "mentions": 3,
-      "first_mention": "Dec 01, 2025",
-      "last_seen": "",
-      "detail_url": "https://serenitystock.com/stocks/NYQ/ANET",
-      "post_url": "",
-      "company_name": "Arista Networks, Inc.",
-      "data_coverage": "performance_table_only",
-      "stance_changed": false,
-      "new_mention_since_previous": false,
-      "changed_since_previous": false,
-      "new_since_previous": false,
-      "previous_stance": null,
-      "mentions_delta": 0,
-      "stance_history": [],
-      "price": {
-        "latest_close": 204.11,
-        "latest_date": "2026-12-16",
-        "first_close": 128.11,
-        "first_price_date": "2025-12-01",
-        "return_pct": 59.32,
-        "currency": "USD",
-        "basis": "unadjusted_daily_close",
-        "provider": "Yahoo Finance (unofficial via yfinance)",
-        "fetched_utc": "2026-12-17T03:19:29+00:00"
-      }
-    },
-    {
       "ticker": "AMTB",
       "stance": "watchlist",
       "summary_en": "",
@@ -24730,11 +24844,11 @@
     },
     {
       "date": "2026-12-17",
-      "stocks": 788,
-      "bullish": 204,
+      "stocks": 792,
+      "bullish": 203,
       "bearish": 63,
-      "neutral": 327,
-      "unclear": 72,
+      "neutral": 334,
+      "unclear": 70,
       "watchlist": 92
     }
   ]
