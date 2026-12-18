@@ -1,7 +1,7 @@
 {
   "source": "https://serenitystock.com/",
   "source_type": "third_party_archive_snapshot",
-  "last_successful_sync_utc": "2026-12-18T02:20:32+00:00",
+  "last_successful_sync_utc": "2026-12-18T11:19:55+00:00",
   "disclaimer": "Not an official or complete X feed. Changes are between observed archive snapshots, not the date a post was authored.",
   "stocks": [
     {
@@ -492,87 +492,6 @@
         "basis": "unadjusted_daily_close",
         "provider": "Yahoo Finance (unofficial via yfinance)",
         "fetched_utc": "2026-12-18T02:20:41+00:00"
-      }
-    },
-    {
-      "ticker": "SPCX",
-      "stance": "neutral",
-      "summary_en": "Author relays Elon Musk saying SpaceX compute rental prices are rising overall, especially for large high-bandwidth training clusters, contrasting with market selloff on oversupply fears.",
-      "mentions": 49,
-      "last_seen": "Nov 28, 2026, 10:01 AM",
-      "first_mention": "Dec 09, 2025, 10:48 PM",
-      "detail_url": "https://serenitystock.com/stocks/NMS/SPCX",
-      "post_url": "https://x.com/aleabitoreddit/status/2126617345569567144",
-      "company_name": "",
-      "stance_changed": false,
-      "new_mention_since_previous": false,
-      "changed_since_previous": false,
-      "new_since_previous": false,
-      "previous_stance": null,
-      "mentions_delta": 0,
-      "stance_history": [
-        {
-          "observed_at_utc": "2026-11-02T23:46:49+00:00",
-          "from": "neutral",
-          "to": "bullish"
-        },
-        {
-          "observed_at_utc": "2026-11-06T11:59:23+00:00",
-          "from": "bullish",
-          "to": "unclear"
-        },
-        {
-          "observed_at_utc": "2026-11-07T23:45:09+00:00",
-          "from": "unclear",
-          "to": "bullish"
-        },
-        {
-          "observed_at_utc": "2026-11-08T11:50:16+00:00",
-          "from": "bullish",
-          "to": "neutral"
-        },
-        {
-          "observed_at_utc": "2026-11-10T23:46:34+00:00",
-          "from": "neutral",
-          "to": "unclear"
-        },
-        {
-          "observed_at_utc": "2026-11-17T11:59:37+00:00",
-          "from": "unclear",
-          "to": "neutral"
-        },
-        {
-          "observed_at_utc": "2026-11-20T06:17:05+00:00",
-          "from": "neutral",
-          "to": "unclear"
-        },
-        {
-          "observed_at_utc": "2026-11-26T06:08:32+00:00",
-          "from": "unclear",
-          "to": "bullish"
-        },
-        {
-          "observed_at_utc": "2026-11-28T04:44:25+00:00",
-          "from": "bullish",
-          "to": "unclear"
-        },
-        {
-          "observed_at_utc": "2026-11-28T14:13:27+00:00",
-          "from": "unclear",
-          "to": "neutral"
-        }
-      ],
-      "summary_ko": "저자는 일론 머스크의 말을 인용하며, SpaceX의 컴퓨팅 임대료가 전반적으로 상승하고 있다고 전합니다. 특히 대용량 고대역폭 훈련 클러스터의 경우, 공급 과잉 우려로 인한 시장 매도세와 대조적입니다.",
-      "price": {
-        "latest_close": 147.21,
-        "latest_date": "2026-12-16",
-        "first_close": 160.95,
-        "first_price_date": "2026-06-12",
-        "return_pct": -8.54,
-        "currency": "USD",
-        "basis": "unadjusted_daily_close",
-        "provider": "Yahoo Finance (unofficial via yfinance)",
-        "fetched_utc": "2026-12-18T02:20:42+00:00"
       }
     },
     {
@@ -2525,6 +2444,280 @@
       }
     },
     {
+      "ticker": "STM",
+      "stance": "bullish",
+      "summary_en": "Author cites STM as part of the laser/photonics theme, pointing to acquisition-driven TAM expansion without company-specific details.",
+      "mentions": 7,
+      "last_seen": "Dec 18, 2026, 08:24 AM",
+      "first_mention": "Feb 07, 2026, 01:44 PM",
+      "detail_url": "https://serenitystock.com/stocks/NYQ/STM",
+      "post_url": "https://x.com/aleabitoreddit/status/2133840917153079801",
+      "company_name": "",
+      "stance_changed": false,
+      "new_mention_since_previous": true,
+      "changed_since_previous": true,
+      "new_since_previous": false,
+      "previous_stance": null,
+      "mentions_delta": 1,
+      "stance_history": [
+        {
+          "observed_at_utc": "2026-12-16T20:17:42+00:00",
+          "from": "neutral",
+          "to": "bullish"
+        }
+      ],
+      "price": {
+        "latest_close": 43.84,
+        "latest_date": "2026-12-16",
+        "first_close": 32.51,
+        "first_price_date": "2026-02-09",
+        "return_pct": 34.85,
+        "currency": "USD",
+        "basis": "unadjusted_daily_close",
+        "provider": "Yahoo Finance (unofficial via yfinance)",
+        "fetched_utc": "2026-12-18T02:21:06+00:00"
+      },
+      "summary_ko": "저자는 STM을 레이저/광학 분야의 일부로 언급하며, 기업별 세부 정보 없이 인수합병에 따른 TAM(총 시장 규모) 확대를 지적합니다."
+    },
+    {
+      "ticker": "MRVL",
+      "stance": "bullish",
+      "summary_en": "Author cites MRVL as part of the laser/photonics theme, pointing to acquisition-driven TAM expansion without company-specific details.",
+      "mentions": 207,
+      "last_seen": "Dec 18, 2026, 08:24 AM",
+      "first_mention": "Aug 25, 2025, 08:41 PM",
+      "detail_url": "https://serenitystock.com/stocks/NMS/MRVL",
+      "post_url": "https://x.com/aleabitoreddit/status/2133840917153079801",
+      "company_name": "",
+      "stance_changed": true,
+      "new_mention_since_previous": true,
+      "changed_since_previous": true,
+      "new_since_previous": false,
+      "previous_stance": "neutral",
+      "mentions_delta": 1,
+      "stance_history": [
+        {
+          "observed_at_utc": "2026-10-30T11:52:23+00:00",
+          "from": "bullish",
+          "to": "unclear"
+        },
+        {
+          "observed_at_utc": "2026-11-02T23:46:49+00:00",
+          "from": "unclear",
+          "to": "bullish"
+        },
+        {
+          "observed_at_utc": "2026-11-03T11:56:43+00:00",
+          "from": "bullish",
+          "to": "neutral"
+        },
+        {
+          "observed_at_utc": "2026-11-05T12:04:42+00:00",
+          "from": "neutral",
+          "to": "unclear"
+        },
+        {
+          "observed_at_utc": "2026-11-12T12:07:42+00:00",
+          "from": "unclear",
+          "to": "bullish"
+        },
+        {
+          "observed_at_utc": "2026-11-13T23:49:43+00:00",
+          "from": "bullish",
+          "to": "neutral"
+        },
+        {
+          "observed_at_utc": "2026-12-16T20:17:42+00:00",
+          "from": "neutral",
+          "to": "unclear"
+        },
+        {
+          "observed_at_utc": "2026-12-17T11:41:41+00:00",
+          "from": "unclear",
+          "to": "neutral"
+        },
+        {
+          "observed_at_utc": "2026-12-18T11:19:55+00:00",
+          "from": "neutral",
+          "to": "bullish"
+        }
+      ],
+      "price": {
+        "latest_close": 159.15,
+        "latest_date": "2026-12-16",
+        "first_close": 72.95,
+        "first_price_date": "2025-08-25",
+        "return_pct": 118.16,
+        "currency": "USD",
+        "basis": "unadjusted_daily_close",
+        "provider": "Yahoo Finance (unofficial via yfinance)",
+        "fetched_utc": "2026-12-18T02:21:03+00:00"
+      },
+      "summary_ko": "작성자는 MRVL을 레이저/광학 테마의 일부로 언급하며, 회사별 세부 정보 없이 인수합병에 따른 TAM(총 시장 규모) 확대를 지적합니다."
+    },
+    {
+      "ticker": "COHR",
+      "stance": "bullish",
+      "summary_en": "Author cites COHR as part of the laser/photonics theme, pointing to acquisition-driven TAM expansion without company-specific details.",
+      "mentions": 238,
+      "last_seen": "Dec 18, 2026, 08:24 AM",
+      "first_mention": "Dec 01, 2025, 05:21 PM",
+      "detail_url": "https://serenitystock.com/stocks/NYQ/COHR",
+      "post_url": "https://x.com/aleabitoreddit/status/2133840917153079801",
+      "company_name": "코히런트 (Coherent)",
+      "stance_changed": true,
+      "new_mention_since_previous": true,
+      "changed_since_previous": true,
+      "new_since_previous": false,
+      "previous_stance": "neutral",
+      "mentions_delta": 1,
+      "stance_history": [
+        {
+          "observed_at_utc": "2026-11-03T06:02:39+00:00",
+          "from": "bullish",
+          "to": "unclear"
+        },
+        {
+          "observed_at_utc": "2026-11-03T23:48:06+00:00",
+          "from": "unclear",
+          "to": "neutral"
+        },
+        {
+          "observed_at_utc": "2026-11-05T12:04:42+00:00",
+          "from": "neutral",
+          "to": "bullish"
+        },
+        {
+          "observed_at_utc": "2026-11-06T11:59:23+00:00",
+          "from": "bullish",
+          "to": "neutral"
+        },
+        {
+          "observed_at_utc": "2026-11-08T11:50:16+00:00",
+          "from": "neutral",
+          "to": "bullish"
+        },
+        {
+          "observed_at_utc": "2026-11-29T14:15:39+00:00",
+          "from": "bullish",
+          "to": "neutral"
+        },
+        {
+          "observed_at_utc": "2026-12-16T10:12:36+00:00",
+          "from": "neutral",
+          "to": "bullish"
+        },
+        {
+          "observed_at_utc": "2026-12-16T20:17:42+00:00",
+          "from": "bullish",
+          "to": "neutral"
+        },
+        {
+          "observed_at_utc": "2026-12-18T11:19:55+00:00",
+          "from": "neutral",
+          "to": "bullish"
+        }
+      ],
+      "price": {
+        "latest_close": 258.98,
+        "latest_date": "2026-12-16",
+        "first_close": 163.5,
+        "first_price_date": "2025-12-01",
+        "return_pct": 58.4,
+        "currency": "USD",
+        "basis": "unadjusted_daily_close",
+        "provider": "Yahoo Finance (unofficial via yfinance)",
+        "fetched_utc": "2026-12-18T02:21:07+00:00"
+      },
+      "summary_ko": "저자는 COHR을 레이저/광학 분야의 일환으로 언급하며, 기업별 세부 정보 없이 인수합병에 따른 TAM(총 시장 규모) 확대를 지적합니다."
+    },
+    {
+      "ticker": "SPCX",
+      "stance": "unclear",
+      "summary_en": "The author invokes $SPCX only as an analogy, saying Anduril feels like the SPCX of the defense sector given how many people want exposure to it.",
+      "mentions": 54,
+      "last_seen": "Dec 18, 2026, 04:12 AM",
+      "first_mention": "Dec 09, 2025, 10:48 PM",
+      "detail_url": "https://serenitystock.com/stocks/NMS/SPCX",
+      "post_url": "https://x.com/aleabitoreddit/status/2133777518586921295",
+      "company_name": "",
+      "stance_changed": true,
+      "new_mention_since_previous": true,
+      "changed_since_previous": true,
+      "new_since_previous": false,
+      "previous_stance": "neutral",
+      "mentions_delta": 5,
+      "stance_history": [
+        {
+          "observed_at_utc": "2026-11-02T23:46:49+00:00",
+          "from": "neutral",
+          "to": "bullish"
+        },
+        {
+          "observed_at_utc": "2026-11-06T11:59:23+00:00",
+          "from": "bullish",
+          "to": "unclear"
+        },
+        {
+          "observed_at_utc": "2026-11-07T23:45:09+00:00",
+          "from": "unclear",
+          "to": "bullish"
+        },
+        {
+          "observed_at_utc": "2026-11-08T11:50:16+00:00",
+          "from": "bullish",
+          "to": "neutral"
+        },
+        {
+          "observed_at_utc": "2026-11-10T23:46:34+00:00",
+          "from": "neutral",
+          "to": "unclear"
+        },
+        {
+          "observed_at_utc": "2026-11-17T11:59:37+00:00",
+          "from": "unclear",
+          "to": "neutral"
+        },
+        {
+          "observed_at_utc": "2026-11-20T06:17:05+00:00",
+          "from": "neutral",
+          "to": "unclear"
+        },
+        {
+          "observed_at_utc": "2026-11-26T06:08:32+00:00",
+          "from": "unclear",
+          "to": "bullish"
+        },
+        {
+          "observed_at_utc": "2026-11-28T04:44:25+00:00",
+          "from": "bullish",
+          "to": "unclear"
+        },
+        {
+          "observed_at_utc": "2026-11-28T14:13:27+00:00",
+          "from": "unclear",
+          "to": "neutral"
+        },
+        {
+          "observed_at_utc": "2026-12-18T11:19:55+00:00",
+          "from": "neutral",
+          "to": "unclear"
+        }
+      ],
+      "price": {
+        "latest_close": 147.21,
+        "latest_date": "2026-12-16",
+        "first_close": 160.95,
+        "first_price_date": "2026-06-12",
+        "return_pct": -8.54,
+        "currency": "USD",
+        "basis": "unadjusted_daily_close",
+        "provider": "Yahoo Finance (unofficial via yfinance)",
+        "fetched_utc": "2026-12-18T02:20:42+00:00"
+      },
+      "summary_ko": "작성자는 $SPCX를 단지 비유로만 언급하며, 많은 사람들이 SPCX에 노출되기를 원한다는 점을 감안할 때 Anduril이 방위 산업 부문의 SPCX처럼 느껴진다고 말합니다."
+    },
+    {
       "ticker": "THALES",
       "stance": "neutral",
       "summary_en": "Thales is listed in the author's Trendforce-sourced QC exposure basket under semiconductors & servers with a $58.48B market cap, without further personal commentary.",
@@ -2780,77 +2973,6 @@
       }
     },
     {
-      "ticker": "MRVL",
-      "stance": "neutral",
-      "summary_en": "Marvell is listed in the author's Trendforce-sourced QC exposure basket under semiconductors & servers with a $139.77B market cap, without further personal commentary.",
-      "mentions": 206,
-      "last_seen": "Dec 17, 2026, 03:25 AM",
-      "first_mention": "Aug 25, 2025, 08:41 PM",
-      "detail_url": "https://serenitystock.com/stocks/NMS/MRVL",
-      "post_url": "https://x.com/aleabitoreddit/status/2133403101831004532",
-      "company_name": "",
-      "stance_changed": false,
-      "new_mention_since_previous": false,
-      "changed_since_previous": false,
-      "new_since_previous": false,
-      "previous_stance": null,
-      "mentions_delta": 0,
-      "stance_history": [
-        {
-          "observed_at_utc": "2026-10-30T11:52:23+00:00",
-          "from": "bullish",
-          "to": "unclear"
-        },
-        {
-          "observed_at_utc": "2026-11-02T23:46:49+00:00",
-          "from": "unclear",
-          "to": "bullish"
-        },
-        {
-          "observed_at_utc": "2026-11-03T11:56:43+00:00",
-          "from": "bullish",
-          "to": "neutral"
-        },
-        {
-          "observed_at_utc": "2026-11-05T12:04:42+00:00",
-          "from": "neutral",
-          "to": "unclear"
-        },
-        {
-          "observed_at_utc": "2026-11-12T12:07:42+00:00",
-          "from": "unclear",
-          "to": "bullish"
-        },
-        {
-          "observed_at_utc": "2026-11-13T23:49:43+00:00",
-          "from": "bullish",
-          "to": "neutral"
-        },
-        {
-          "observed_at_utc": "2026-12-16T20:17:42+00:00",
-          "from": "neutral",
-          "to": "unclear"
-        },
-        {
-          "observed_at_utc": "2026-12-17T11:41:41+00:00",
-          "from": "unclear",
-          "to": "neutral"
-        }
-      ],
-      "summary_ko": "마벨은 Trendforce에서 제공한 저자의 QC 익스포저 바스켓에 반도체 및 서버 부문으로 등재되어 있으며, 시가총액은 1,397억 7천만 달러입니다. 이에 대한 추가적인 개인적 의견은 없습니다.",
-      "price": {
-        "latest_close": 159.15,
-        "latest_date": "2026-12-16",
-        "first_close": 72.95,
-        "first_price_date": "2025-08-25",
-        "return_pct": 118.16,
-        "currency": "USD",
-        "basis": "unadjusted_daily_close",
-        "provider": "Yahoo Finance (unofficial via yfinance)",
-        "fetched_utc": "2026-12-18T02:21:03+00:00"
-      }
-    },
-    {
       "ticker": "LSCC",
       "stance": "neutral",
       "summary_en": "Lattice Semiconductor is listed in the author's Trendforce-sourced QC exposure basket under semiconductors & servers with a $24.25B market cap, without further personal commentary.",
@@ -2969,15 +3091,15 @@
       "stance_history": [],
       "summary_ko": "Fortinet은 추가적인 개인적 의견 없이 네트워킹 장비 부문에서 시가총액 1,279억 4,000만 달러로 저자의 Trendforce 출처 QC 노출 바스켓에 등재되어 있습니다.",
       "price": {
-        "latest_close": 174.13,
-        "latest_date": "2026-12-16",
-        "first_close": null,
-        "first_price_date": null,
-        "return_pct": null,
+        "latest_close": 179.48,
+        "latest_date": "2026-12-17",
+        "first_close": 179.48,
+        "first_price_date": "2026-12-17",
+        "return_pct": 0.0,
         "currency": "USD",
         "basis": "unadjusted_daily_close",
         "provider": "Yahoo Finance (unofficial via yfinance)",
-        "fetched_utc": "2026-12-18T02:21:04+00:00"
+        "fetched_utc": "2026-12-18T11:20:01+00:00"
       }
     },
     {
@@ -3097,12 +3219,12 @@
       "detail_url": "https://serenitystock.com/stocks/NYQ/WOLF",
       "post_url": "https://x.com/aleabitoreddit/status/2133570433459106072",
       "company_name": "",
-      "stance_changed": true,
-      "new_mention_since_previous": true,
-      "changed_since_previous": true,
+      "stance_changed": false,
+      "new_mention_since_previous": false,
+      "changed_since_previous": false,
       "new_since_previous": false,
-      "previous_stance": "bullish",
-      "mentions_delta": 1,
+      "previous_stance": null,
+      "mentions_delta": 0,
       "stance_history": [
         {
           "observed_at_utc": "2026-12-18T02:20:32+00:00",
@@ -3110,6 +3232,7 @@
           "to": "neutral"
         }
       ],
+      "summary_ko": "Wolfspeed는 Micron으로부터 2억 달러의 지분 투자를 받고 300mm 탄화규소 솔루션 및 GaN 협력에 대한 6억 달러 규모의 다년 계약을 체결했습니다.",
       "price": {
         "latest_close": 21.64,
         "latest_date": "2026-12-16",
@@ -3120,8 +3243,7 @@
         "basis": "unadjusted_daily_close",
         "provider": "Yahoo Finance (unofficial via yfinance)",
         "fetched_utc": "2026-12-18T02:21:06+00:00"
-      },
-      "summary_ko": "Wolfspeed는 Micron으로부터 2억 달러의 지분 투자를 받고 300mm 탄화규소 솔루션 및 GaN 협력에 대한 6억 달러 규모의 다년 계약을 체결했습니다."
+      }
     },
     {
       "ticker": "MU",
@@ -3133,12 +3255,12 @@
       "detail_url": "https://serenitystock.com/stocks/NMS/MU",
       "post_url": "https://x.com/aleabitoreddit/status/2133570433459106072",
       "company_name": "마이크론 (Micron)",
-      "stance_changed": true,
-      "new_mention_since_previous": true,
-      "changed_since_previous": true,
+      "stance_changed": false,
+      "new_mention_since_previous": false,
+      "changed_since_previous": false,
       "new_since_previous": false,
-      "previous_stance": "bullish",
-      "mentions_delta": 7,
+      "previous_stance": null,
+      "mentions_delta": 0,
       "stance_history": [
         {
           "observed_at_utc": "2026-11-04T23:51:55+00:00",
@@ -3171,49 +3293,13 @@
           "to": "neutral"
         }
       ],
+      "summary_ko": "마이크론은 Wolfspeed에 2억 달러의 지분 투자를 단행했으며, 300mm 탄화규소 솔루션 및 GaN 협력에 중점을 둔 6억 달러 규모의 다년 계약을 발표했습니다.",
       "price": {
         "latest_close": 801.79,
         "latest_date": "2026-12-16",
         "first_close": 156.83,
         "first_price_date": "2025-09-25",
         "return_pct": 411.25,
-        "currency": "USD",
-        "basis": "unadjusted_daily_close",
-        "provider": "Yahoo Finance (unofficial via yfinance)",
-        "fetched_utc": "2026-12-18T02:21:06+00:00"
-      },
-      "summary_ko": "마이크론은 Wolfspeed에 2억 달러의 지분 투자를 단행했으며, 300mm 탄화규소 솔루션 및 GaN 협력에 중점을 둔 6억 달러 규모의 다년 계약을 발표했습니다."
-    },
-    {
-      "ticker": "STM",
-      "stance": "bullish",
-      "summary_en": "Bullish on STM's acquisition of Almae and subsequent multi-billion dollar AWS CW laser contract, with a speculative model of ~$350m-$700m annual revenue at 45%-50% gross margins.",
-      "mentions": 6,
-      "last_seen": "Dec 16, 2026, 11:39 AM",
-      "first_mention": "Feb 07, 2026, 01:44 PM",
-      "detail_url": "https://serenitystock.com/stocks/NYQ/STM",
-      "post_url": "https://x.com/aleabitoreddit/status/2133165183002648984",
-      "company_name": "",
-      "stance_changed": false,
-      "new_mention_since_previous": false,
-      "changed_since_previous": false,
-      "new_since_previous": false,
-      "previous_stance": null,
-      "mentions_delta": 0,
-      "stance_history": [
-        {
-          "observed_at_utc": "2026-12-16T20:17:42+00:00",
-          "from": "neutral",
-          "to": "bullish"
-        }
-      ],
-      "summary_ko": "STM의 Almae 인수 및 후속 AWS CW 레이저 계약(수십억 달러 규모)에 대해 낙관적이며, 45%~50%의 매출총이익률로 연간 매출액이 약 3억 5천만~7억 달러에 달할 것으로 추정되는 모델을 제시합니다.",
-      "price": {
-        "latest_close": 43.84,
-        "latest_date": "2026-12-16",
-        "first_close": 32.51,
-        "first_price_date": "2026-02-09",
-        "return_pct": 34.85,
         "currency": "USD",
         "basis": "unadjusted_daily_close",
         "provider": "Yahoo Finance (unofficial via yfinance)",
@@ -3329,77 +3415,6 @@
         "basis": "unadjusted_daily_close",
         "provider": "Yahoo Finance (unofficial via yfinance)",
         "fetched_utc": "2026-12-18T02:21:06+00:00"
-      }
-    },
-    {
-      "ticker": "COHR",
-      "stance": "neutral",
-      "summary_en": "Mentions COHR as focusing on 400mW+ higher ranges, citing Coherent's $20B LTA grounded in 400mW; no explicit investment stance.",
-      "mentions": 237,
-      "last_seen": "Dec 16, 2026, 11:39 AM",
-      "first_mention": "Dec 01, 2025, 05:21 PM",
-      "detail_url": "https://serenitystock.com/stocks/NYQ/COHR",
-      "post_url": "https://x.com/aleabitoreddit/status/2133165183002648984",
-      "company_name": "코히런트 (Coherent)",
-      "stance_changed": false,
-      "new_mention_since_previous": false,
-      "changed_since_previous": false,
-      "new_since_previous": false,
-      "previous_stance": null,
-      "mentions_delta": 0,
-      "stance_history": [
-        {
-          "observed_at_utc": "2026-11-03T06:02:39+00:00",
-          "from": "bullish",
-          "to": "unclear"
-        },
-        {
-          "observed_at_utc": "2026-11-03T23:48:06+00:00",
-          "from": "unclear",
-          "to": "neutral"
-        },
-        {
-          "observed_at_utc": "2026-11-05T12:04:42+00:00",
-          "from": "neutral",
-          "to": "bullish"
-        },
-        {
-          "observed_at_utc": "2026-11-06T11:59:23+00:00",
-          "from": "bullish",
-          "to": "neutral"
-        },
-        {
-          "observed_at_utc": "2026-11-08T11:50:16+00:00",
-          "from": "neutral",
-          "to": "bullish"
-        },
-        {
-          "observed_at_utc": "2026-11-29T14:15:39+00:00",
-          "from": "bullish",
-          "to": "neutral"
-        },
-        {
-          "observed_at_utc": "2026-12-16T10:12:36+00:00",
-          "from": "neutral",
-          "to": "bullish"
-        },
-        {
-          "observed_at_utc": "2026-12-16T20:17:42+00:00",
-          "from": "bullish",
-          "to": "neutral"
-        }
-      ],
-      "summary_ko": "400mW 이상의 고출력 범위에 초점을 맞추고 있는 COHR을 언급하며, 400mW를 기반으로 한 Coherent의 200억 달러 규모 LTA를 인용했습니다. 명시적인 투자 입장은 없습니다.",
-      "price": {
-        "latest_close": 258.98,
-        "latest_date": "2026-12-16",
-        "first_close": 163.5,
-        "first_price_date": "2025-12-01",
-        "return_pct": 58.4,
-        "currency": "USD",
-        "basis": "unadjusted_daily_close",
-        "provider": "Yahoo Finance (unofficial via yfinance)",
-        "fetched_utc": "2026-12-18T02:21:07+00:00"
       }
     },
     {
@@ -24865,10 +24880,10 @@
     {
       "date": "2026-12-18",
       "stocks": 792,
-      "bullish": 201,
+      "bullish": 203,
       "bearish": 63,
-      "neutral": 336,
-      "unclear": 70,
+      "neutral": 333,
+      "unclear": 71,
       "watchlist": 92
     }
   ]
