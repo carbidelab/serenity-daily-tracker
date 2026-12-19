@@ -1,7 +1,7 @@
 {
   "source": "https://serenitystock.com/",
   "source_type": "third_party_archive_snapshot",
-  "last_successful_sync_utc": "2026-12-19T10:47:02+00:00",
+  "last_successful_sync_utc": "2026-12-19T15:54:35+00:00",
   "disclaimer": "Not an official or complete X feed. Changes are between observed archive snapshots, not the date a post was authored.",
   "stocks": [
     {
@@ -2765,6 +2765,7 @@
           "to": "bullish"
         }
       ],
+      "summary_ko": "작가는 세르게이 브린이 GOOGL의 자원을 RSI에 투입하고 경쟁사들에게 속도를 늦추라고 촉구하는 다리오의 주장을 무시하고 있다는 점을 언급하며, 궁극적으로는 Google이 승리할 것이라고 전망합니다.",
       "price": {
         "latest_close": 279.92,
         "latest_date": "2026-12-17",
@@ -2775,8 +2776,7 @@
         "basis": "unadjusted_daily_close",
         "provider": "Yahoo Finance (unofficial via yfinance)",
         "fetched_utc": "2026-12-19T02:12:35+00:00"
-      },
-      "summary_ko": "작가는 세르게이 브린이 GOOGL의 자원을 RSI에 투입하고 경쟁사들에게 속도를 늦추라고 촉구하는 다리오의 주장을 무시하고 있다는 점을 언급하며, 궁극적으로는 Google이 승리할 것이라고 전망합니다."
+      }
     },
     {
       "ticker": "ANT",
@@ -2856,6 +2856,7 @@
           "to": "bearish"
         }
       ],
+      "summary_ko": "작성자는 세르게이 브린이 GOOGL의 자원을 RSI로 전환하고 경쟁을 늦추라는 요구를 무시하는 상황에서 $ANT가 장기적으로 버틸 수 있을지 의문을 제기합니다.",
       "price": {
         "latest_close": 137.5,
         "latest_date": "2026-12-17",
@@ -2866,8 +2867,7 @@
         "basis": "unadjusted_daily_close",
         "provider": "Yahoo Finance (unofficial via yfinance)",
         "fetched_utc": "2026-12-19T02:12:35+00:00"
-      },
-      "summary_ko": "작성자는 세르게이 브린이 GOOGL의 자원을 RSI로 전환하고 경쟁을 늦추라는 요구를 무시하는 상황에서 $ANT가 장기적으로 버틸 수 있을지 의문을 제기합니다."
+      }
     },
     {
       "ticker": "THALES",
