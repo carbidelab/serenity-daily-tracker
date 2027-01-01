@@ -1,7 +1,7 @@
 {
   "source": "https://serenitystock.com/",
   "source_type": "third_party_archive_snapshot",
-  "last_successful_sync_utc": "2027-01-01T03:49:15+00:00",
+  "last_successful_sync_utc": "2027-01-01T13:40:38+00:00",
   "disclaimer": "Not an official or complete X feed. Changes are between observed archive snapshots, not the date a post was authored.",
   "stocks": [
     {
@@ -2291,6 +2291,52 @@
       }
     },
     {
+      "ticker": "TSLA",
+      "stance": "unclear",
+      "summary_en": "Author references the TSLA Optimus 3 demo while questioning whether physical-labor jobs are nearing obsolescence amid the industry's current momentum.",
+      "mentions": 117,
+      "last_seen": "Jan 01, 2027, 04:22 AM",
+      "first_mention": "Aug 25, 2025, 08:41 PM",
+      "detail_url": "https://serenitystock.com/stocks/NMS/TSLA",
+      "post_url": "https://x.com/aleabitoreddit/status/2138853315530420652",
+      "company_name": "",
+      "stance_changed": true,
+      "new_mention_since_previous": true,
+      "changed_since_previous": true,
+      "new_since_previous": false,
+      "previous_stance": "bullish",
+      "mentions_delta": 1,
+      "stance_history": [
+        {
+          "observed_at_utc": "2026-11-04T23:51:55+00:00",
+          "from": "unclear",
+          "to": "neutral"
+        },
+        {
+          "observed_at_utc": "2027-01-01T03:49:15+00:00",
+          "from": "neutral",
+          "to": "bullish"
+        },
+        {
+          "observed_at_utc": "2027-01-01T13:40:38+00:00",
+          "from": "bullish",
+          "to": "unclear"
+        }
+      ],
+      "price": {
+        "latest_close": 389.99,
+        "latest_date": "2026-12-31",
+        "first_close": 346.6,
+        "first_price_date": "2025-08-25",
+        "return_pct": 12.52,
+        "currency": "USD",
+        "basis": "unadjusted_daily_close",
+        "provider": "Yahoo Finance (unofficial via yfinance)",
+        "fetched_utc": "2027-01-01T03:49:43+00:00"
+      },
+      "summary_ko": "작가는 업계의 현재 추세 속에서 육체 노동이 곧 사라질지 의문을 제기하면서 테슬라의 옵티머스 3 데모를 언급합니다."
+    },
+    {
       "ticker": "SIVE.ST",
       "stance": "bullish",
       "summary_en": "Author notes limited supply and technological barriers in mid-range lasers, implying a positive read-through for SIVE.",
@@ -2301,11 +2347,11 @@
       "post_url": "https://x.com/aleabitoreddit/status/2138609011805016134",
       "company_name": "",
       "stance_changed": false,
-      "new_mention_since_previous": true,
-      "changed_since_previous": true,
+      "new_mention_since_previous": false,
+      "changed_since_previous": false,
       "new_since_previous": false,
       "previous_stance": null,
-      "mentions_delta": 6,
+      "mentions_delta": 0,
       "stance_history": [
         {
           "observed_at_utc": "2026-11-03T11:56:43+00:00",
@@ -2333,6 +2379,7 @@
           "to": "bullish"
         }
       ],
+      "summary_ko": "작성자는 중저가 레이저의 공급 제한 및 기술적 장벽을 언급하며, 이는 SIVE에 긍정적인 영향을 미칠 것으로 시사합니다.",
       "price": {
         "latest_close": 13.55,
         "latest_date": "2026-12-30",
@@ -2343,8 +2390,7 @@
         "basis": "unadjusted_daily_close",
         "provider": "Yahoo Finance (unofficial via yfinance)",
         "fetched_utc": "2027-01-01T03:49:40+00:00"
-      },
-      "summary_ko": "작성자는 중저가 레이저의 공급 제한 및 기술적 장벽을 언급하며, 이는 SIVE에 긍정적인 영향을 미칠 것으로 시사합니다."
+      }
     },
     {
       "ticker": "MXL",
@@ -2357,12 +2403,13 @@
       "post_url": "https://x.com/aleabitoreddit/status/2138609011805016134",
       "company_name": "",
       "stance_changed": false,
-      "new_mention_since_previous": true,
-      "changed_since_previous": true,
+      "new_mention_since_previous": false,
+      "changed_since_previous": false,
       "new_since_previous": false,
       "previous_stance": null,
-      "mentions_delta": 2,
+      "mentions_delta": 0,
       "stance_history": [],
+      "summary_ko": "작성자 주석 MXL은 2027년에 공급망에 진입할 것으로 예상되며, 이는 향후 긍정적인 요소입니다.",
       "price": {
         "latest_close": 42.98,
         "latest_date": "2026-12-31",
@@ -2373,8 +2420,7 @@
         "basis": "unadjusted_daily_close",
         "provider": "Yahoo Finance (unofficial via yfinance)",
         "fetched_utc": "2027-01-01T03:49:40+00:00"
-      },
-      "summary_ko": "작성자 주석 MXL은 2027년에 공급망에 진입할 것으로 예상되며, 이는 향후 긍정적인 요소입니다."
+      }
     },
     {
       "ticker": "MRVL",
@@ -2387,11 +2433,11 @@
       "post_url": "https://x.com/aleabitoreddit/status/2138609011805016134",
       "company_name": "",
       "stance_changed": false,
-      "new_mention_since_previous": true,
-      "changed_since_previous": true,
+      "new_mention_since_previous": false,
+      "changed_since_previous": false,
       "new_since_previous": false,
       "previous_stance": null,
-      "mentions_delta": 3,
+      "mentions_delta": 0,
       "stance_history": [
         {
           "observed_at_utc": "2026-10-30T11:52:23+00:00",
@@ -2439,6 +2485,7 @@
           "to": "bullish"
         }
       ],
+      "summary_ko": "작성자는 AVGO와 MRVL 간 DSP 부족 현상이 심각하며 리드 타임이 연장되었다고 언급합니다.",
       "price": {
         "latest_close": 155.54,
         "latest_date": "2026-12-31",
@@ -2449,8 +2496,7 @@
         "basis": "unadjusted_daily_close",
         "provider": "Yahoo Finance (unofficial via yfinance)",
         "fetched_utc": "2027-01-01T03:49:41+00:00"
-      },
-      "summary_ko": "작성자는 AVGO와 MRVL 간 DSP 부족 현상이 심각하며 리드 타임이 연장되었다고 언급합니다."
+      }
     },
     {
       "ticker": "LITE",
@@ -2462,12 +2508,12 @@
       "detail_url": "https://serenitystock.com/stocks/NMS/LITE",
       "post_url": "https://x.com/aleabitoreddit/status/2138609011805016134",
       "company_name": "",
-      "stance_changed": true,
-      "new_mention_since_previous": true,
-      "changed_since_previous": true,
+      "stance_changed": false,
+      "new_mention_since_previous": false,
+      "changed_since_previous": false,
       "new_since_previous": false,
-      "previous_stance": "neutral",
-      "mentions_delta": 3,
+      "previous_stance": null,
+      "mentions_delta": 0,
       "stance_history": [
         {
           "observed_at_utc": "2026-10-29T05:54:36+00:00",
@@ -2555,6 +2601,7 @@
           "to": "bullish"
         }
       ],
+      "summary_ko": "작성자는 LITE가 중급 제품의 레이저 ASP를 8~9% 인상했으며, 400mW 제품의 가격 인상률이 10%를 초과했다고 언급했습니다.",
       "price": {
         "latest_close": 605.44,
         "latest_date": "2026-12-31",
@@ -2565,8 +2612,7 @@
         "basis": "unadjusted_daily_close",
         "provider": "Yahoo Finance (unofficial via yfinance)",
         "fetched_utc": "2027-01-01T03:49:41+00:00"
-      },
-      "summary_ko": "작성자는 LITE가 중급 제품의 레이저 ASP를 8~9% 인상했으며, 400mW 제품의 가격 인상률이 10%를 초과했다고 언급했습니다."
+      }
     },
     {
       "ticker": "COHR",
@@ -2579,11 +2625,11 @@
       "post_url": "https://x.com/aleabitoreddit/status/2138609011805016134",
       "company_name": "코히런트 (Coherent)",
       "stance_changed": false,
-      "new_mention_since_previous": true,
-      "changed_since_previous": true,
+      "new_mention_since_previous": false,
+      "changed_since_previous": false,
       "new_since_previous": false,
       "previous_stance": null,
-      "mentions_delta": 3,
+      "mentions_delta": 0,
       "stance_history": [
         {
           "observed_at_utc": "2026-11-03T06:02:39+00:00",
@@ -2631,6 +2677,7 @@
           "to": "bullish"
         }
       ],
+      "summary_ko": "작성자는 400mW 가격 인상이 10%를 초과한 것으로 보고되었으며, 이는 COHR에 긍정적인 요소라고 언급합니다.",
       "price": {
         "latest_close": 239.46,
         "latest_date": "2026-12-31",
@@ -2641,8 +2688,7 @@
         "basis": "unadjusted_daily_close",
         "provider": "Yahoo Finance (unofficial via yfinance)",
         "fetched_utc": "2027-01-01T03:49:41+00:00"
-      },
-      "summary_ko": "작성자는 400mW 가격 인상이 10%를 초과한 것으로 보고되었으며, 이는 COHR에 긍정적인 요소라고 언급합니다."
+      }
     },
     {
       "ticker": "AXTI",
@@ -2655,11 +2701,11 @@
       "post_url": "https://x.com/aleabitoreddit/status/2138609011805016134",
       "company_name": "",
       "stance_changed": false,
-      "new_mention_since_previous": true,
-      "changed_since_previous": true,
+      "new_mention_since_previous": false,
+      "changed_since_previous": false,
       "new_since_previous": false,
       "previous_stance": null,
-      "mentions_delta": 4,
+      "mentions_delta": 0,
       "stance_history": [
         {
           "observed_at_utc": "2026-11-27T15:06:06+00:00",
@@ -2672,6 +2718,7 @@
           "to": "bullish"
         }
       ],
+      "summary_ko": "작성자는 광학 InP 기판 수요가 66.7% 부족한 것으로 파악했으며, 이는 AXTI에 긍정적인 영향을 미칠 것으로 보입니다.",
       "price": {
         "latest_close": 30.65,
         "latest_date": "2026-12-31",
@@ -2682,8 +2729,7 @@
         "basis": "unadjusted_daily_close",
         "provider": "Yahoo Finance (unofficial via yfinance)",
         "fetched_utc": "2027-01-01T03:49:42+00:00"
-      },
-      "summary_ko": "작성자는 광학 InP 기판 수요가 66.7% 부족한 것으로 파악했으며, 이는 AXTI에 긍정적인 영향을 미칠 것으로 보입니다."
+      }
     },
     {
       "ticker": "AVGO",
@@ -2695,12 +2741,12 @@
       "detail_url": "https://serenitystock.com/stocks/NMS/AVGO",
       "post_url": "https://x.com/aleabitoreddit/status/2138609011805016134",
       "company_name": "",
-      "stance_changed": true,
-      "new_mention_since_previous": true,
-      "changed_since_previous": true,
+      "stance_changed": false,
+      "new_mention_since_previous": false,
+      "changed_since_previous": false,
       "new_since_previous": false,
-      "previous_stance": "neutral",
-      "mentions_delta": 4,
+      "previous_stance": null,
+      "mentions_delta": 0,
       "stance_history": [
         {
           "observed_at_utc": "2026-11-11T23:56:52+00:00",
@@ -2723,6 +2769,7 @@
           "to": "bullish"
         }
       ],
+      "summary_ko": "작성자는 AVGO가 중급형 레이저 ASP를 8~9% 인상했으며 DSP 공급 부족이 심각하다고 언급합니다.",
       "price": {
         "latest_close": 386.85,
         "latest_date": "2026-12-31",
@@ -2733,8 +2780,7 @@
         "basis": "unadjusted_daily_close",
         "provider": "Yahoo Finance (unofficial via yfinance)",
         "fetched_utc": "2027-01-01T03:49:42+00:00"
-      },
-      "summary_ko": "작성자는 AVGO가 중급형 레이저 ASP를 8~9% 인상했으며 DSP 공급 부족이 심각하다고 언급합니다."
+      }
     },
     {
       "ticker": "AAOI",
@@ -2747,11 +2793,11 @@
       "post_url": "https://x.com/aleabitoreddit/status/2138609011805016134",
       "company_name": "어플라이드 옵토일렉트로닉스 (Applied Optoelectronics)",
       "stance_changed": false,
-      "new_mention_since_previous": true,
-      "changed_since_previous": true,
+      "new_mention_since_previous": false,
+      "changed_since_previous": false,
       "new_since_previous": false,
       "previous_stance": null,
-      "mentions_delta": 3,
+      "mentions_delta": 0,
       "stance_history": [
         {
           "observed_at_utc": "2026-11-02T23:46:49+00:00",
@@ -2799,6 +2845,7 @@
           "to": "bearish"
         }
       ],
+      "summary_ko": "작성자는 하이퍼스케일러 LTA가 계약 가격 인상을 제한하며, 이는 AOI에 덜 긍정적이라고 언급합니다.",
       "price": {
         "latest_close": 29.13,
         "latest_date": "2026-12-31",
@@ -2809,49 +2856,7 @@
         "basis": "unadjusted_daily_close",
         "provider": "Yahoo Finance (unofficial via yfinance)",
         "fetched_utc": "2027-01-01T03:49:42+00:00"
-      },
-      "summary_ko": "작성자는 하이퍼스케일러 LTA가 계약 가격 인상을 제한하며, 이는 AOI에 덜 긍정적이라고 언급합니다."
-    },
-    {
-      "ticker": "TSLA",
-      "stance": "bullish",
-      "summary_en": "Author expresses excitement about TSLA and Elon Musk, highlighting US humanoids playing soccer.",
-      "mentions": 116,
-      "last_seen": "Dec 31, 2026, 10:07 PM",
-      "first_mention": "Aug 25, 2025, 08:41 PM",
-      "detail_url": "https://serenitystock.com/stocks/NMS/TSLA",
-      "post_url": "https://x.com/aleabitoreddit/status/2138758863335891380",
-      "company_name": "",
-      "stance_changed": true,
-      "new_mention_since_previous": true,
-      "changed_since_previous": true,
-      "new_since_previous": false,
-      "previous_stance": "neutral",
-      "mentions_delta": 2,
-      "stance_history": [
-        {
-          "observed_at_utc": "2026-11-04T23:51:55+00:00",
-          "from": "unclear",
-          "to": "neutral"
-        },
-        {
-          "observed_at_utc": "2027-01-01T03:49:15+00:00",
-          "from": "neutral",
-          "to": "bullish"
-        }
-      ],
-      "price": {
-        "latest_close": 389.99,
-        "latest_date": "2026-12-31",
-        "first_close": 346.6,
-        "first_price_date": "2025-08-25",
-        "return_pct": 12.52,
-        "currency": "USD",
-        "basis": "unadjusted_daily_close",
-        "provider": "Yahoo Finance (unofficial via yfinance)",
-        "fetched_utc": "2027-01-01T03:49:43+00:00"
-      },
-      "summary_ko": "작성자는 TSLA와 일론 머스크에 대한 기대감을 표현하며 미국 휴머노이드가 축구를 하는 모습을 강조합니다."
+      }
     },
     {
       "ticker": "RASA",
@@ -2866,9 +2871,9 @@
       "stance_changed": false,
       "new_mention_since_previous": false,
       "changed_since_previous": false,
-      "new_since_previous": true,
+      "new_since_previous": false,
       "previous_stance": null,
-      "mentions_delta": null,
+      "mentions_delta": 0,
       "stance_history": [],
       "summary_ko": "저자는 구체적인 주장을 제시하지 않은 채, 이전의 발견 이후 외국 기관들이 채택한 이름들 가운데 라사를 언급합니다."
     },
@@ -2882,12 +2887,12 @@
       "detail_url": "https://serenitystock.com/stocks/NYQ/WOLF",
       "post_url": "https://x.com/aleabitoreddit/status/2138297557424230554",
       "company_name": "",
-      "stance_changed": true,
-      "new_mention_since_previous": true,
-      "changed_since_previous": true,
+      "stance_changed": false,
+      "new_mention_since_previous": false,
+      "changed_since_previous": false,
       "new_since_previous": false,
-      "previous_stance": "neutral",
-      "mentions_delta": 1,
+      "previous_stance": null,
+      "mentions_delta": 0,
       "stance_history": [
         {
           "observed_at_utc": "2026-12-18T02:20:32+00:00",
@@ -2900,6 +2905,7 @@
           "to": "watchlist"
         }
       ],
+      "summary_ko": "작성자는 잠재적 사례로 WOLF를 언급하며 크라우드소싱 방식의 고체형 변압기 제안을 요청합니다.",
       "price": {
         "latest_close": 25.8,
         "latest_date": "2026-12-31",
@@ -2910,8 +2916,7 @@
         "basis": "unadjusted_daily_close",
         "provider": "Yahoo Finance (unofficial via yfinance)",
         "fetched_utc": "2027-01-01T03:49:43+00:00"
-      },
-      "summary_ko": "작성자는 잠재적 사례로 WOLF를 언급하며 크라우드소싱 방식의 고체형 변압기 제안을 요청합니다."
+      }
     },
     {
       "ticker": "SHAZ",
@@ -2923,12 +2928,12 @@
       "detail_url": "https://serenitystock.com/stocks/NCM/SHAZ",
       "post_url": "https://x.com/aleabitoreddit/status/2138277133072126235",
       "company_name": "",
-      "stance_changed": true,
-      "new_mention_since_previous": true,
-      "changed_since_previous": true,
+      "stance_changed": false,
+      "new_mention_since_previous": false,
+      "changed_since_previous": false,
       "new_since_previous": false,
-      "previous_stance": "neutral",
-      "mentions_delta": 2,
+      "previous_stance": null,
+      "mentions_delta": 0,
       "stance_history": [
         {
           "observed_at_utc": "2026-11-17T06:11:36+00:00",
@@ -2941,6 +2946,7 @@
           "to": "bullish"
         }
       ],
+      "summary_ko": "작성자는 SHAZ의 9억 2천만 달러 규모 GPU 계약을 강조하며, 수출 관련 계약 취소에도 불구하고 네오클라우드가 유사한 가격과 더 나은 경제성으로 5년 계약을 확보할 수 있음을 보여준다고 말합니다.",
       "price": {
         "latest_close": 26.82,
         "latest_date": "2026-12-31",
@@ -2951,8 +2957,7 @@
         "basis": "unadjusted_daily_close",
         "provider": "Yahoo Finance (unofficial via yfinance)",
         "fetched_utc": "2027-01-01T03:49:44+00:00"
-      },
-      "summary_ko": "작성자는 SHAZ의 9억 2천만 달러 규모 GPU 계약을 강조하며, 수출 관련 계약 취소에도 불구하고 네오클라우드가 유사한 가격과 더 나은 경제성으로 5년 계약을 확보할 수 있음을 보여준다고 말합니다."
+      }
     },
     {
       "ticker": "NVDA",
@@ -2965,11 +2970,11 @@
       "post_url": "https://x.com/aleabitoreddit/status/2138277133072126235",
       "company_name": "엔비디아 (NVIDIA)",
       "stance_changed": false,
-      "new_mention_since_previous": true,
-      "changed_since_previous": true,
+      "new_mention_since_previous": false,
+      "changed_since_previous": false,
       "new_since_previous": false,
       "previous_stance": null,
-      "mentions_delta": 3,
+      "mentions_delta": 0,
       "stance_history": [
         {
           "observed_at_utc": "2026-11-02T23:46:49+00:00",
@@ -3117,6 +3122,7 @@
           "to": "neutral"
         }
       ],
+      "summary_ko": "작성자는 GPU 임대료 인상 및 네오클라우드 경제와 관련하여 Nvidia GPU 구매액이 2,500억 달러에 달할 것으로 예상된다고 언급합니다.",
       "price": {
         "latest_close": 134.85,
         "latest_date": "2026-12-31",
@@ -3127,8 +3133,7 @@
         "basis": "unadjusted_daily_close",
         "provider": "Yahoo Finance (unofficial via yfinance)",
         "fetched_utc": "2027-01-01T03:49:44+00:00"
-      },
-      "summary_ko": "작성자는 GPU 임대료 인상 및 네오클라우드 경제와 관련하여 Nvidia GPU 구매액이 2,500억 달러에 달할 것으로 예상된다고 언급합니다."
+      }
     },
     {
       "ticker": "NBIS",
@@ -3141,11 +3146,11 @@
       "post_url": "https://x.com/aleabitoreddit/status/2138277133072126235",
       "company_name": "",
       "stance_changed": false,
-      "new_mention_since_previous": true,
-      "changed_since_previous": true,
+      "new_mention_since_previous": false,
+      "changed_since_previous": false,
       "new_since_previous": false,
       "previous_stance": null,
-      "mentions_delta": 1,
+      "mentions_delta": 0,
       "stance_history": [
         {
           "observed_at_utc": "2026-11-03T06:02:39+00:00",
@@ -3188,6 +3193,7 @@
           "to": "bullish"
         }
       ],
+      "summary_ko": "저자는 NBIS를 네오클라우드로 규정하고 다른 기업의 GPU 계약 검토를 통해 네오클라우드 경제성이 장기적으로 검증될 것이라는 결론을 내립니다.",
       "price": {
         "latest_close": 85.94,
         "latest_date": "2026-12-31",
@@ -3198,8 +3204,7 @@
         "basis": "unadjusted_daily_close",
         "provider": "Yahoo Finance (unofficial via yfinance)",
         "fetched_utc": "2027-01-01T03:49:44+00:00"
-      },
-      "summary_ko": "저자는 NBIS를 네오클라우드로 규정하고 다른 기업의 GPU 계약 검토를 통해 네오클라우드 경제성이 장기적으로 검증될 것이라는 결론을 내립니다."
+      }
     },
     {
       "ticker": "SHERF",
@@ -3214,9 +3219,9 @@
       "stance_changed": false,
       "new_mention_since_previous": false,
       "changed_since_previous": false,
-      "new_since_previous": true,
+      "new_since_previous": false,
       "previous_stance": null,
-      "mentions_delta": null,
+      "mentions_delta": 0,
       "stance_history": [],
       "price": {
         "latest_close": 0.2244,
@@ -3244,9 +3249,9 @@
       "stance_changed": false,
       "new_mention_since_previous": false,
       "changed_since_previous": false,
-      "new_since_previous": true,
+      "new_since_previous": false,
       "previous_stance": null,
-      "mentions_delta": null,
+      "mentions_delta": 0,
       "stance_history": [],
       "summary_ko": "작성자는 베네수엘라의 정권 교체 이후 골드 리저브(Gold Reserve)에 대한 논지를 공유한 것을 회상하며, 다음 날 92.86% 상승으로 마감되었고 현재 쿠바의 상황과 비교했습니다."
     },
@@ -3260,12 +3265,12 @@
       "detail_url": "https://serenitystock.com/stocks/NYQ/STM",
       "post_url": "https://x.com/aleabitoreddit/status/2137934273386860871",
       "company_name": "",
-      "stance_changed": true,
-      "new_mention_since_previous": true,
-      "changed_since_previous": true,
+      "stance_changed": false,
+      "new_mention_since_previous": false,
+      "changed_since_previous": false,
       "new_since_previous": false,
       "previous_stance": "bullish",
-      "mentions_delta": 1,
+      "mentions_delta": 0,
       "stance_history": [
         {
           "observed_at_utc": "2026-12-16T20:17:42+00:00",
@@ -3301,12 +3306,12 @@
       "detail_url": "https://serenitystock.com/stocks/NCM/POET",
       "post_url": "https://x.com/aleabitoreddit/status/2137934273386860871",
       "company_name": "",
-      "stance_changed": true,
-      "new_mention_since_previous": true,
-      "changed_since_previous": true,
+      "stance_changed": false,
+      "new_mention_since_previous": false,
+      "changed_since_previous": false,
       "new_since_previous": false,
       "previous_stance": "bullish",
-      "mentions_delta": 2,
+      "mentions_delta": 0,
       "stance_history": [
         {
           "observed_at_utc": "2026-11-03T11:56:43+00:00",
@@ -3347,12 +3352,12 @@
       "detail_url": "https://serenitystock.com/stocks/NYQ/JBL",
       "post_url": "https://x.com/aleabitoreddit/status/2137934273386860871",
       "company_name": "",
-      "stance_changed": true,
-      "new_mention_since_previous": true,
-      "changed_since_previous": true,
+      "stance_changed": false,
+      "new_mention_since_previous": false,
+      "changed_since_previous": false,
       "new_since_previous": false,
       "previous_stance": "bullish",
-      "mentions_delta": 1,
+      "mentions_delta": 0,
       "stance_history": [
         {
           "observed_at_utc": "2026-12-16T20:17:42+00:00",
@@ -3389,11 +3394,11 @@
       "post_url": "https://x.com/aleabitoreddit/status/2137934273386860871",
       "company_name": "",
       "stance_changed": false,
-      "new_mention_since_previous": true,
-      "changed_since_previous": true,
+      "new_mention_since_previous": false,
+      "changed_since_previous": false,
       "new_since_previous": false,
       "previous_stance": null,
-      "mentions_delta": 2,
+      "mentions_delta": 0,
       "stance_history": [],
       "price": {
         "latest_close": 37.54,
@@ -9386,9 +9391,9 @@
       "stance_changed": false,
       "new_mention_since_previous": false,
       "changed_since_previous": false,
-      "new_since_previous": true,
+      "new_since_previous": false,
       "previous_stance": null,
-      "mentions_delta": null,
+      "mentions_delta": 0,
       "stance_history": [],
       "price": {
         "latest_close": 3625.8201,
@@ -9656,9 +9661,9 @@
       "stance_changed": false,
       "new_mention_since_previous": false,
       "changed_since_previous": false,
-      "new_since_previous": true,
+      "new_since_previous": false,
       "previous_stance": null,
-      "mentions_delta": null,
+      "mentions_delta": 0,
       "stance_history": [],
       "price": {
         "latest_close": 0.32,
@@ -12571,9 +12576,9 @@
       "stance_changed": false,
       "new_mention_since_previous": false,
       "changed_since_previous": false,
-      "new_since_previous": true,
+      "new_since_previous": false,
       "previous_stance": null,
-      "mentions_delta": null,
+      "mentions_delta": 0,
       "stance_history": [],
       "price": {
         "latest_close": 17.06,
@@ -12729,9 +12734,9 @@
       "stance_changed": false,
       "new_mention_since_previous": false,
       "changed_since_previous": false,
-      "new_since_previous": true,
+      "new_since_previous": false,
       "previous_stance": null,
-      "mentions_delta": null,
+      "mentions_delta": 0,
       "stance_history": [],
       "price": {
         "latest_close": 185.94,
@@ -12759,9 +12764,9 @@
       "stance_changed": false,
       "new_mention_since_previous": false,
       "changed_since_previous": false,
-      "new_since_previous": true,
+      "new_since_previous": false,
       "previous_stance": null,
-      "mentions_delta": null,
+      "mentions_delta": 0,
       "stance_history": [],
       "price": {
         "latest_close": 53.69,
@@ -14864,9 +14869,9 @@
       "stance_changed": false,
       "new_mention_since_previous": false,
       "changed_since_previous": false,
-      "new_since_previous": true,
+      "new_since_previous": false,
       "previous_stance": null,
-      "mentions_delta": null,
+      "mentions_delta": 0,
       "stance_history": []
     },
     {
@@ -25288,10 +25293,10 @@
     {
       "date": "2027-01-01",
       "stocks": 801,
-      "bullish": 205,
+      "bullish": 204,
       "bearish": 64,
       "neutral": 333,
-      "unclear": 71,
+      "unclear": 72,
       "watchlist": 94
     }
   ]
